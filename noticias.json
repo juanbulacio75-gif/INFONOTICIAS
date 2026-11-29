@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-11-29",
   "noticias": [
     {
       "fecha": "2026-11-27",
@@ -37,7 +37,7 @@
       "impacto": "medio",
       "efecto": "neutro",
       "titulo": "EMAE de septiembre: la actividad rebotó 1,1% mensual pero sigue 1,2% abajo del año pasado",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato a seguir por su efecto en la demanda y los costos de la construcción en seco.",
       "fuente": "Fracrán Noticias (datos INDEC)",
       "url": "https://www.fracran.com.ar/noticias/2026-11-24-resumen-informativo-argentina-24-11"
     },
@@ -47,7 +47,7 @@
       "impacto": "medio",
       "efecto": "positivo",
       "titulo": "Córdoba propone bajar 30% el Inmobiliario Urbano y recortar Ingresos Brutos en 2027",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato a seguir por su efecto en la demanda y los costos de la construcción en seco.",
       "fuente": "Hoy Día Córdoba",
       "url": "https://hoydia.com.ar/hoy-cordoba/llaryora-anuncio-una-baja-del-30-en-el-inmobiliario-urbano/"
     },
@@ -67,7 +67,7 @@
       "impacto": "medio",
       "efecto": "positivo",
       "titulo": "ANSES licitó fondos UVA para créditos hipotecarios: ofertas por $273.000 millones",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato a seguir por su efecto en la demanda y los costos de la construcción en seco.",
       "fuente": "iProUP",
       "url": "https://www.iproup.com/finanzas/73251-por-que-los-creditos-hipotecarios-uva-vuelven-a-ganar-terreno"
     },
@@ -87,7 +87,7 @@
       "impacto": "alto",
       "efecto": "positivo",
       "titulo": "Córdoba capital: el permiso de edificación se tramita 100% online",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato a seguir por su efecto en la demanda y los costos de la construcción en seco.",
       "fuente": "La Voz / Infonegocios",
       "url": "https://infonegocios.info/ciudad-informa/a-cuatro-meses-de-su-creacion-la-plataforma-digital-de-obras-privadas-lleva-mas-de-1-500-gestiones"
     },
@@ -107,19 +107,9 @@
       "impacto": "medio",
       "efecto": "neutro",
       "titulo": "ETEX, dueña de Durlock, cerró su planta de yeso de General Roca",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato a seguir por su efecto en la demanda y los costos de la construcción en seco.",
       "fuente": "Perfil",
       "url": "https://perfil.com/economia/el-dueno-de-durlock-cerro-una-historica-fabrica-en-rio-negro-y-despidio-a-sus-ultimos-empleados-a40-ad2Tb7f1t8du"
-    },
-    {
-      "fecha": "2026-11-17",
-      "categoria": "Política",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "Presupuesto 2027: el oficialismo consiguió dictamen de mayoría y lo lleva al recinto",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
-      "fuente": "Perfil / Parlamentario",
-      "url": "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
     },
     {
       "fecha": "2026-11-17",
@@ -132,6 +122,26 @@
       "url": "https://www.puntal.com.ar/construir/el-costo-construir-cordoba-supero-los-106-millones-metro-cuadrado-y-sigue-alza-n268370"
     },
     {
+      "fecha": "2026-11-17",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "El costo de la construcción en el GBA subió 1,7% en octubre y los precios mayoristas 1,6%",
+      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "fuente": "El Cronista",
+      "url": "https://www.cronista.com/economia-politica/la-inflacion-mayorista-fue-del-16-en-octubre/"
+    },
+    {
+      "fecha": "2026-11-17",
+      "categoria": "Política",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Presupuesto 2027: el oficialismo consiguió dictamen de mayoría y lo lleva al recinto",
+      "paraVos": "Dato a seguir por su efecto en la demanda y los costos de la construcción en seco.",
+      "fuente": "Perfil / Parlamentario",
+      "url": "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
+    },
+    {
       "fecha": "2026-11-12",
       "categoria": "Economía",
       "impacto": "medio",
@@ -140,16 +150,6 @@
       "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
       "fuente": "Rankia (datos INDEC)",
       "url": "https://www.rankia.com.ar/noticias/bolsa/7550399-inflacion-octubre-2026-ipc-indec-fue-2-mas-alto-abril"
-    },
-    {
-      "fecha": "2026-11-10",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "ISAC de INDEC: la actividad de la construcción subió 5,1% interanual en septiembre",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
-      "fuente": "INDEC",
-      "url": "https://www.indec.gob.ar/uploads/informesdeprensa/isac_11_26F4E69BED3F.pdf"
     }
   ]
 }
