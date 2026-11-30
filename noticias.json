@@ -1,6 +1,16 @@
 {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "noticias": [
+    {
+      "fecha": "2026-11-30",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Consultoras recortan la proyección de inflación de noviembre a entre 1,8% y 2%",
+      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/11/30/inflacion-de-noviembre-las-consultoras-recortaron-sus-proyecciones-y-ahora-apuntan-al-18-por-ciento/"
+    },
     {
       "fecha": "2026-11-27",
       "categoria": "Economía",
@@ -37,7 +47,7 @@
       "impacto": "medio",
       "efecto": "neutro",
       "titulo": "EMAE de septiembre: la actividad rebotó 1,1% mensual pero sigue 1,2% abajo del año pasado",
-      "paraVos": "Dato a seguir por su efecto en la demanda y los costos de la construcción en seco.",
+      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
       "fuente": "Fracrán Noticias (datos INDEC)",
       "url": "https://www.fracran.com.ar/noticias/2026-11-24-resumen-informativo-argentina-24-11"
     },
@@ -47,7 +57,7 @@
       "impacto": "medio",
       "efecto": "positivo",
       "titulo": "Córdoba propone bajar 30% el Inmobiliario Urbano y recortar Ingresos Brutos en 2027",
-      "paraVos": "Dato a seguir por su efecto en la demanda y los costos de la construcción en seco.",
+      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
       "fuente": "Hoy Día Córdoba",
       "url": "https://hoydia.com.ar/hoy-cordoba/llaryora-anuncio-una-baja-del-30-en-el-inmobiliario-urbano/"
     },
@@ -67,7 +77,7 @@
       "impacto": "medio",
       "efecto": "positivo",
       "titulo": "ANSES licitó fondos UVA para créditos hipotecarios: ofertas por $273.000 millones",
-      "paraVos": "Dato a seguir por su efecto en la demanda y los costos de la construcción en seco.",
+      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
       "fuente": "iProUP",
       "url": "https://www.iproup.com/finanzas/73251-por-que-los-creditos-hipotecarios-uva-vuelven-a-ganar-terreno"
     },
@@ -87,7 +97,7 @@
       "impacto": "alto",
       "efecto": "positivo",
       "titulo": "Córdoba capital: el permiso de edificación se tramita 100% online",
-      "paraVos": "Dato a seguir por su efecto en la demanda y los costos de la construcción en seco.",
+      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
       "fuente": "La Voz / Infonegocios",
       "url": "https://infonegocios.info/ciudad-informa/a-cuatro-meses-de-su-creacion-la-plataforma-digital-de-obras-privadas-lleva-mas-de-1-500-gestiones"
     },
@@ -107,7 +117,7 @@
       "impacto": "medio",
       "efecto": "neutro",
       "titulo": "ETEX, dueña de Durlock, cerró su planta de yeso de General Roca",
-      "paraVos": "Dato a seguir por su efecto en la demanda y los costos de la construcción en seco.",
+      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
       "fuente": "Perfil",
       "url": "https://perfil.com/economia/el-dueno-de-durlock-cerro-una-historica-fabrica-en-rio-negro-y-despidio-a-sus-ultimos-empleados-a40-ad2Tb7f1t8du"
     },
@@ -137,19 +147,9 @@
       "impacto": "medio",
       "efecto": "neutro",
       "titulo": "Presupuesto 2027: el oficialismo consiguió dictamen de mayoría y lo lleva al recinto",
-      "paraVos": "Dato a seguir por su efecto en la demanda y los costos de la construcción en seco.",
+      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
       "fuente": "Perfil / Parlamentario",
       "url": "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
-    },
-    {
-      "fecha": "2026-11-12",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Inflación de octubre: 2,2% mensual, la más alta desde abril",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
-      "fuente": "Rankia (datos INDEC)",
-      "url": "https://www.rankia.com.ar/noticias/bolsa/7550399-inflacion-octubre-2026-ipc-indec-fue-2-mas-alto-abril"
     }
   ]
 }
