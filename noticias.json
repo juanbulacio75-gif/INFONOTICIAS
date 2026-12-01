@@ -1,15 +1,45 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "noticias": [
+    {
+      "fecha": "2026-12-01",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "El dólar mayorista cerró noviembre en $1.610, con una suba cercana al 5% en el mes",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "NewsDigitales",
+      "url": "https://www.newsdigitales.com/economia/351377-noviembre-cerro-con-el-dolar-en-alza-cuanto-puede-subir-en-diciembre/"
+    },
+    {
+      "fecha": "2026-12-01",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "El BCRA compró USD 518 millones en noviembre, menos de la mitad del ritmo diario de octubre",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "NewsDigitales",
+      "url": "https://www.newsdigitales.com/economia/351377-noviembre-cerro-con-el-dolar-en-alza-cuanto-puede-subir-en-diciembre/"
+    },
     {
       "fecha": "2026-11-30",
       "categoria": "Economía",
       "impacto": "medio",
       "efecto": "neutro",
       "titulo": "Consultoras recortan la proyección de inflación de noviembre a entre 1,8% y 2%",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
       "fuente": "Infobae",
       "url": "https://www.infobae.com/economia/2026/11/30/inflacion-de-noviembre-las-consultoras-recortaron-sus-proyecciones-y-ahora-apuntan-al-18-por-ciento/"
+    },
+    {
+      "fecha": "2026-11-29",
+      "categoria": "Córdoba",
+      "impacto": "bajo",
+      "efecto": "positivo",
+      "titulo": "Llaryora cerró su recorrida por Tercero Arriba con anuncios de obras y viviendas por más de $1.139 millones",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Prensa Mercosur (La Ribera Multimedio)",
+      "url": "https://prensamercosur.org/2026/11/29/llaryora-completo-su-recorrida-por-todas-las-localidades-del-departamento-tercero-arriba/"
     },
     {
       "fecha": "2026-11-27",
@@ -17,9 +47,19 @@
       "impacto": "medio",
       "efecto": "negativo",
       "titulo": "El Gobierno busca suavizar la suba del dólar y acotar el traspaso a precios",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
       "fuente": "Infobae",
       "url": "https://www.infobae.com/economia/2026/11/27/el-gobierno-salio-a-marcar-la-cancha-para-suavizar-la-suba-del-dolar-y-busca-acotar-el-impacto-sobre-la-inflacion/"
+    },
+    {
+      "fecha": "2026-11-27",
+      "categoria": "Social y cultural",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "La Plata: presentaron una vivienda de 55 m² impresa en 3D con mortero de cemento",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/sociedad/2026/11/27/una-casa-hecha-integramente-con-impresion-3d-asi-es-el-proyecto-argentino-que-marco-un-hito-en-america-latina/"
     },
     {
       "fecha": "2026-11-26",
@@ -27,7 +67,7 @@
       "impacto": "medio",
       "efecto": "negativo",
       "titulo": "Camarco Santa Fe: el sector perdió unos 85.000 empleos desde 2023 y pide sostener la obra pública",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
       "fuente": "Radio Eme",
       "url": "https://www.radioeme.com/2026/11/empresarios-de-la-construccion-respaldaron-el-plan-de-obra-publica-provincial/"
     },
@@ -37,7 +77,7 @@
       "impacto": "alto",
       "efecto": "negativo",
       "titulo": "El dólar oficial llegó a $1.615 y el mayorista cerró en un récord de $1.593",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
       "fuente": "Ámbito",
       "url": "https://www.ambito.com/finanzas/dolar-el-mercado-vuelve-operar-el-feriado-y-todas-las-miradas-apuntan-la-brecha-cambiaria-n6348489"
     },
@@ -47,7 +87,7 @@
       "impacto": "medio",
       "efecto": "neutro",
       "titulo": "EMAE de septiembre: la actividad rebotó 1,1% mensual pero sigue 1,2% abajo del año pasado",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
       "fuente": "Fracrán Noticias (datos INDEC)",
       "url": "https://www.fracran.com.ar/noticias/2026-11-24-resumen-informativo-argentina-24-11"
     },
@@ -57,7 +97,7 @@
       "impacto": "medio",
       "efecto": "positivo",
       "titulo": "Córdoba propone bajar 30% el Inmobiliario Urbano y recortar Ingresos Brutos en 2027",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
       "fuente": "Hoy Día Córdoba",
       "url": "https://hoydia.com.ar/hoy-cordoba/llaryora-anuncio-una-baja-del-30-en-el-inmobiliario-urbano/"
     },
@@ -67,7 +107,7 @@
       "impacto": "medio",
       "efecto": "negativo",
       "titulo": "Crédito hipotecario: 23.942 altas entre enero y octubre, 38,9% menos que en 2025",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
       "fuente": "mercado.com.ar",
       "url": "https://mercado.com.ar/finanzas/credito-hipotecario-2026-acumula-23-942-altas-hasta-octubre-y-cae-389-interanual"
     },
@@ -77,7 +117,7 @@
       "impacto": "medio",
       "efecto": "positivo",
       "titulo": "ANSES licitó fondos UVA para créditos hipotecarios: ofertas por $273.000 millones",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
       "fuente": "iProUP",
       "url": "https://www.iproup.com/finanzas/73251-por-que-los-creditos-hipotecarios-uva-vuelven-a-ganar-terreno"
     },
@@ -87,7 +127,7 @@
       "impacto": "medio",
       "efecto": "negativo",
       "titulo": "El consumo de cemento cayó 9,3% interanual en octubre",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
       "fuente": "iProfesional",
       "url": "https://www.iprofesional.com/negocios/469429-loma-negra-destina-hasta-us50-millones-para-recompra-de-acciones"
     },
@@ -97,7 +137,7 @@
       "impacto": "alto",
       "efecto": "positivo",
       "titulo": "Córdoba capital: el permiso de edificación se tramita 100% online",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
       "fuente": "La Voz / Infonegocios",
       "url": "https://infonegocios.info/ciudad-informa/a-cuatro-meses-de-su-creacion-la-plataforma-digital-de-obras-privadas-lleva-mas-de-1-500-gestiones"
     },
@@ -107,49 +147,9 @@
       "impacto": "medio",
       "efecto": "negativo",
       "titulo": "Indicador CAMARCO: el costo de construir subió 1,2% en octubre",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
       "fuente": "CAMARCO",
       "url": "https://www.camarco.org.ar/2026/11/17/indicador-camarco-octubre-2026/"
-    },
-    {
-      "fecha": "2026-11-17",
-      "categoria": "Materiales",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "ETEX, dueña de Durlock, cerró su planta de yeso de General Roca",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
-      "fuente": "Perfil",
-      "url": "https://perfil.com/economia/el-dueno-de-durlock-cerro-una-historica-fabrica-en-rio-negro-y-despidio-a-sus-ultimos-empleados-a40-ad2Tb7f1t8du"
-    },
-    {
-      "fecha": "2026-11-17",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "En Córdoba el costo de construir superó $1,06 millones por m² y sube 34,6% interanual",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
-      "fuente": "Puntal",
-      "url": "https://www.puntal.com.ar/construir/el-costo-construir-cordoba-supero-los-106-millones-metro-cuadrado-y-sigue-alza-n268370"
-    },
-    {
-      "fecha": "2026-11-17",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "El costo de la construcción en el GBA subió 1,7% en octubre y los precios mayoristas 1,6%",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
-      "fuente": "El Cronista",
-      "url": "https://www.cronista.com/economia-politica/la-inflacion-mayorista-fue-del-16-en-octubre/"
-    },
-    {
-      "fecha": "2026-11-17",
-      "categoria": "Política",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "Presupuesto 2027: el oficialismo consiguió dictamen de mayoría y lo lleva al recinto",
-      "paraVos": "Dato que presiona costos o demanda en la construcción en seco.",
-      "fuente": "Perfil / Parlamentario",
-      "url": "https://www.parlamentario.com/2026/11/17/presupuesto-2027-con-la-ayuda-de-aliados-lla-obtuvo-dictamen-de-mayoria-y-se-debate-la-proxima-semana/"
     }
   ]
 }
