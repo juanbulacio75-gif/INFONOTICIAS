@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "noticias": [
     {
       "fecha": "2026-12-02",
@@ -33,6 +33,26 @@
     },
     {
       "fecha": "2026-12-01",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "La UIA estima que la industria cayó 0,3% en octubre y la construcción pesó en la baja",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/01/la-industria-sigue-sin-recuperarse-volvio-a-caer-en-octubre-y-acumula-un-rojo-de-26-en-el-ano-segun-la-uia/"
+    },
+    {
+      "fecha": "2026-12-01",
+      "categoria": "Política",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Camarco renovó su Consejo Ejecutivo 2026-2028 y Gustavo Weiss sigue al frente",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/networking/2026/12/01/la-camara-argentina-de-la-construccion-renovo-su-consejo-ejecutivo-para-el-periodo-2026-2028/"
+    },
+    {
+      "fecha": "2026-12-01",
       "categoria": "Social y cultural",
       "impacto": "bajo",
       "efecto": "neutro",
@@ -53,16 +73,6 @@
     },
     {
       "fecha": "2026-12-01",
-      "categoria": "Política",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "Camarco renovó su Consejo Ejecutivo 2026-2028 y Gustavo Weiss sigue al frente",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/networking/2026/12/01/la-camara-argentina-de-la-construccion-renovo-su-consejo-ejecutivo-para-el-periodo-2026-2028/"
-    },
-    {
-      "fecha": "2026-12-01",
       "categoria": "Economía",
       "impacto": "bajo",
       "efecto": "positivo",
@@ -70,6 +80,46 @@
       "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
       "fuente": "Ámbito",
       "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-miercoles-2-diciembre-n6351515"
+    },
+    {
+      "fecha": "2026-12-01",
+      "categoria": "Laboral",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Rige el Fondo de Asistencia Laboral y la construcción queda excluida",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Diario Río Negro",
+      "url": "https://www.rionegro.com.ar/economia/ya-rige-el-fal-en-argentina-que-explico-el-gobierno-sobre-aportes-exenciones-y-uso-desde-2028-4820605/"
+    },
+    {
+      "fecha": "2026-12-01",
+      "categoria": "Córdoba",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Córdoba: las ventas de ferretería y materiales cayeron 4,3% en noviembre",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/economia/las-ventas-minoristas-cayeron-54-en-noviembre-en-cordoba/"
+    },
+    {
+      "fecha": "2026-12-01",
+      "categoria": "Córdoba",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Córdoba: Almaceneros midió 1,91% de inflación en noviembre",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Todo lo que pasa",
+      "url": "https://todoloquepasa.com.ar/2026/12/01/la-inflacion-de-noviembre-en-cordoba-segun-almaceneros-fue-del-191-y-hubo-caida-en-ventas/"
+    },
+    {
+      "fecha": "2026-12-01",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "negativo",
+      "titulo": "La recaudación de noviembre quedó por debajo de la inflación",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/01/la-recaudacion-tributaria-quedo-por-debajo-de-la-inflacion-en-noviembre-cuales-son-los-factores-que-explican-la-baja/"
     },
     {
       "fecha": "2026-11-30",
@@ -100,56 +150,6 @@
       "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
       "fuente": "Infobae",
       "url": "https://www.infobae.com/economia/2026/11/27/el-gobierno-salio-a-marcar-la-cancha-para-suavizar-la-suba-del-dolar-y-busca-acotar-el-impacto-sobre-la-inflacion/"
-    },
-    {
-      "fecha": "2026-11-27",
-      "categoria": "Social y cultural",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "La Plata: presentaron una vivienda de 55 m² impresa en 3D con mortero de cemento",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/sociedad/2026/11/27/una-casa-hecha-integramente-con-impresion-3d-asi-es-el-proyecto-argentino-que-marco-un-hito-en-america-latina/"
-    },
-    {
-      "fecha": "2026-11-26",
-      "categoria": "Laboral",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Camarco Santa Fe: el sector perdió unos 85.000 empleos desde 2023 y pide sostener la obra pública",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Radio Eme",
-      "url": "https://www.radioeme.com/2026/11/empresarios-de-la-construccion-respaldaron-el-plan-de-obra-publica-provincial/"
-    },
-    {
-      "fecha": "2026-11-25",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Bancor lanzó hipotecarios en UVA para comprar o construir vivienda única, con tasa desde 7,5%",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Perfil Córdoba",
-      "url": "https://www.perfil.com/cordoba/bancor-activa-nuevos-hipotecarios-quienes-pueden-acceder-y-cuanto-pueden-pedir-awyti6j7WfAX"
-    },
-    {
-      "fecha": "2026-11-24",
-      "categoria": "Economía",
-      "impacto": "alto",
-      "efecto": "negativo",
-      "titulo": "El dólar oficial llegó a $1.615 y el mayorista cerró en un récord de $1.593",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Ámbito",
-      "url": "https://www.ambito.com/finanzas/dolar-el-mercado-vuelve-operar-el-feriado-y-todas-las-miradas-apuntan-la-brecha-cambiaria-n6348489"
-    },
-    {
-      "fecha": "2026-11-24",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "EMAE de septiembre: la actividad rebotó 1,1% mensual pero sigue 1,2% abajo del año pasado",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Fracrán Noticias (datos INDEC)",
-      "url": "https://www.fracran.com.ar/noticias/2026-11-24-resumen-informativo-argentina-24-11"
     }
   ]
 }
