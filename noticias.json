@@ -1,6 +1,116 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "noticias": [
+    {
+      "fecha": "2026-12-03",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El crédito al sector privado no repuntó con fuerza en noviembre",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/03/un-motor-clave-de-la-economia-siguio-sin-mostrar-senales-de-repunte-en-noviembre-y-complica-la-velocidad-de-la-reactivacion/"
+    },
+    {
+      "fecha": "2026-12-03",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "La mora de las familias bajó en octubre, pero subió la de las empresas",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/economia/morosidad-familias-bcra"
+    },
+    {
+      "fecha": "2026-12-03",
+      "categoria": "Normativa",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Córdoba: la Ley Impositiva 2027 va a primera lectura el 9 de diciembre",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Prensa Mercosur",
+      "url": "https://prensamercosur.org/2026/12/03/la-legislatura-dara-primera-lectura-al-proyecto-de-presupuesto-el-9-de-diciembre/"
+    },
+    {
+      "fecha": "2026-12-03",
+      "categoria": "Política",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "El Senado postergó el dictamen del Presupuesto 2027",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/03/el-senado-postergo-el-dictamen-del-presupuesto-2027-y-el-oficialismo-negocia-recortar-los-fondos-para-las-universidades/"
+    },
+    {
+      "fecha": "2026-12-03",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "El dólar minorista marcó $1.645 y el riesgo país cerró en 984 puntos",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/economia/el-dolar-alcanzo-un-nuevo-maximo-y-el-riesgo-pais-revirtio-la-suba-aFhXU6B21Uuf"
+    },
+    {
+      "fecha": "2026-12-03",
+      "categoria": "Materiales",
+      "impacto": "alto",
+      "efecto": "neutro",
+      "titulo": "Cemento: en noviembre los despachos subieron 2,2% interanual",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "NewsDigitales",
+      "url": "https://www.newsdigitales.com/economia/351649-repunte-en-los-despachos-de-cemento-en-noviembre-un-respiro-para-un-sector-muy-golpeado/"
+    },
+    {
+      "fecha": "2026-12-03",
+      "categoria": "Política",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El Senado empezó a tratar el Presupuesto 2027",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "InfoRegión",
+      "url": "https://www.inforegion.com.ar/2026/12/03/el-senado-comienza-a-debatir-el-presupuesto-2027-con-foco-en-el-financiamiento-universitario/"
+    },
+    {
+      "fecha": "2026-12-03",
+      "categoria": "Social y cultural",
+      "impacto": "bajo",
+      "efecto": "positivo",
+      "titulo": "Una pyme de la construcción emitió una ON sustentable por $1.000 millones",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Fortuna (Perfil)",
+      "url": "https://fortuna.perfil.com/noticias/inversiones/una-pyme-de-la-construccion-emitio-la-primera-on-sustentable-del-sector-en-argentina-por-1000-millones.phtml"
+    },
+    {
+      "fecha": "2026-12-03",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "El BCRA publica este viernes el REM de noviembre",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Noticias Argentinas",
+      "url": "https://noticiasargentinas.com/economia/expectativas-economicas--el-bcra-dara-a-conocer-este-viernes-el-rem-de-noviembre_a6b11609b7b3c238227c45245"
+    },
+    {
+      "fecha": "2026-12-03",
+      "categoria": "Córdoba",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Industrias de Córdoba frenan inversiones",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "La Pluma Diario",
+      "url": "https://laplumadiario.com/economia/las-industrias-de-cordoba-frenan-inversiones-por-la-incertidumbre-electoral-de-2027/"
+    },
+    {
+      "fecha": "2026-12-02",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El dólar Banco Nación llegó a $1.645 y el mayorista cerró en $1.615",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/02/el-dolar-oficial-subio-por-tercer-dia-consecutivo-y-marco-un-nuevo-maximo/"
+    },
     {
       "fecha": "2026-12-02",
       "categoria": "Economía",
@@ -12,6 +122,26 @@
       "url": "https://www.bloomberglinea.com/latinoamerica/argentina/dolar-en-argentina-las-claves-que-mira-el-mercado-para-diciembre/"
     },
     {
+      "fecha": "2026-12-02",
+      "categoria": "Materiales",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Cemento e insumos para la construcción cayeron fuerte en octubre",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "InfoBAN",
+      "url": "https://www.infoban.com.ar/02/12/2026/la-industria-volvio-a-caer-en-octubre-y-acumula-una-baja-del-26-en-lo-que-va-del-ano-segun-la-uia/"
+    },
+    {
+      "fecha": "2026-12-02",
+      "categoria": "Laboral",
+      "impacto": "alto",
+      "efecto": "neutro",
+      "titulo": "UOCRA: diciembre arranca sin nuevo aumento definido",
+      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "fuente": "El Cronista",
+      "url": "https://www.cronista.com/economia-politica/paritarias-uocra-en-diciembre-2026-cuanto-cobro-este-mes-con-las-escalas-vigentes-y-aguinaldo/"
+    },
+    {
       "fecha": "2026-12-01",
       "categoria": "Economía",
       "impacto": "medio",
@@ -20,136 +150,6 @@
       "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
       "fuente": "NewsDigitales",
       "url": "https://www.newsdigitales.com/economia/351377-noviembre-cerro-con-el-dolar-en-alza-cuanto-puede-subir-en-diciembre/"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "El BCRA compró USD 518 millones en noviembre, menos de la mitad del ritmo diario de octubre",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "NewsDigitales",
-      "url": "https://www.newsdigitales.com/economia/351377-noviembre-cerro-con-el-dolar-en-alza-cuanto-puede-subir-en-diciembre/"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "La UIA estima que la industria cayó 0,3% en octubre y la construcción pesó en la baja",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/01/la-industria-sigue-sin-recuperarse-volvio-a-caer-en-octubre-y-acumula-un-rojo-de-26-en-el-ano-segun-la-uia/"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Política",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "Camarco renovó su Consejo Ejecutivo 2026-2028 y Gustavo Weiss sigue al frente",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/networking/2026/12/01/la-camara-argentina-de-la-construccion-renovo-su-consejo-ejecutivo-para-el-periodo-2026-2028/"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Social y cultural",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "Avellaneda abrió inscripción a 326 viviendas municipales tras el freno nacional a 2.566 obras",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Prensa Mercosur",
-      "url": "https://prensamercosur.org/2026/12/01/avellaneda-ya-hay-mas-de-1-500-inscriptos-en-el-plan-municipal-de-viviendas-tu-casa-tu-futuro/"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "Consultoras ven un 2026 con inflación de entre 30,5% y 31,5%, parecida a la de 2025",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "El Tribuno de Jujuy",
-      "url": "https://eltribunodejujuy.com/nacionales/2026-12-1-8-19-0-la-inflacion-cerraria-en-un-nivel-similar-al-del-ano-pasado"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "positivo",
-      "titulo": "Las reservas subieron USD 1.937 millones a USD 49.373 millones y el riesgo país cerró bajo los 1.000 puntos",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Ámbito",
-      "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-miercoles-2-diciembre-n6351515"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Laboral",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "Rige el Fondo de Asistencia Laboral y la construcción queda excluida",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Diario Río Negro",
-      "url": "https://www.rionegro.com.ar/economia/ya-rige-el-fal-en-argentina-que-explico-el-gobierno-sobre-aportes-exenciones-y-uso-desde-2028-4820605/"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Córdoba: las ventas de ferretería y materiales cayeron 4,3% en noviembre",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/las-ventas-minoristas-cayeron-54-en-noviembre-en-cordoba/"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Córdoba",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "Córdoba: Almaceneros midió 1,91% de inflación en noviembre",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Todo lo que pasa",
-      "url": "https://todoloquepasa.com.ar/2026/12/01/la-inflacion-de-noviembre-en-cordoba-segun-almaceneros-fue-del-191-y-hubo-caida-en-ventas/"
-    },
-    {
-      "fecha": "2026-12-01",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "negativo",
-      "titulo": "La recaudación de noviembre quedó por debajo de la inflación",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/01/la-recaudacion-tributaria-quedo-por-debajo-de-la-inflacion-en-noviembre-cuales-son-los-factores-que-explican-la-baja/"
-    },
-    {
-      "fecha": "2026-11-30",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "Consultoras recortan la proyección de inflación de noviembre a entre 1,8% y 2%",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/11/30/inflacion-de-noviembre-las-consultoras-recortaron-sus-proyecciones-y-ahora-apuntan-al-18-por-ciento/"
-    },
-    {
-      "fecha": "2026-11-29",
-      "categoria": "Córdoba",
-      "impacto": "bajo",
-      "efecto": "positivo",
-      "titulo": "Llaryora cerró su recorrida por Tercero Arriba con anuncios de obras y viviendas por más de $1.139 millones",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Prensa Mercosur (La Ribera Multimedio)",
-      "url": "https://prensamercosur.org/2026/11/29/llaryora-completo-su-recorrida-por-todas-las-localidades-del-departamento-tercero-arriba/"
-    },
-    {
-      "fecha": "2026-11-27",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "El Gobierno busca suavizar la suba del dólar y acotar el traspaso a precios",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/11/27/el-gobierno-salio-a-marcar-la-cancha-para-suavizar-la-suba-del-dolar-y-busca-acotar-el-impacto-sobre-la-inflacion/"
     }
   ]
 }
