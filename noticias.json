@@ -1,35 +1,65 @@
 {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06",
   "noticias": [
     {
-      "fecha": "2026-12-04",
+      "fecha": "2026-12-05",
       "categoria": "Laboral",
       "impacto": "medio",
       "efecto": "negativo",
-      "titulo": "La CGT confirmó un paro de cuatro horas para el 21 de diciembre",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Noticias de la Calle",
-      "url": "https://www.noticiasdelacalle.com.ar/noticias/2026/12/04/211532-la-cgt-confirmo-la-fecha-del-nuevo-paro-sera-de-4-horas-el-21-de-diciembre"
+      "titulo": "Informe del IAG: industria y construcción perdieron 404.000 puestos en tres años",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "InfoBAN",
+      "url": "https://www.infoban.com.ar/05/12/2026/la-industria-y-la-construccion-perdieron-404-mil-puestos-de-trabajo-y-casi-6-millones-de-personas-estan-endeudadas-en-mora/"
+    },
+    {
+      "fecha": "2026-12-05",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "INDEC publica el 9/12 la actividad de la construcción y el 17/12 su costo",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "INDEC",
+      "url": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_2sem2026.pdf"
+    },
+    {
+      "fecha": "2026-12-05",
+      "categoria": "Córdoba",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Nuevocentro anunció una ampliación de 22.350 m² en Córdoba capital",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "El Doce / Mitelefe Córdoba",
+      "url": "https://cordoba.mitelefe.com/cordoba/nuevocentro-anuncio-una-ampliacion-de-22-350-metros-para-los-proximos-18-meses-pid2573895"
+    },
+    {
+      "fecha": "2026-12-05",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Las tasas de caución subieron a 25,5% en la semana, con el dólar mayorista en un nuevo máximo",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/05/semana-financiera-el-riesgo-pais-bajo-tras-varias-ruedas-de-tension-el-dolar-siguio-firme-y-las-acciones-rebotaron-al-cierre/"
     },
     {
       "fecha": "2026-12-04",
       "categoria": "Economía",
       "impacto": "medio",
       "efecto": "negativo",
-      "titulo": "La OCDE recortó a 0,8% el crecimiento argentino de 2026 y subió la inflación a 33%",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "titulo": "Encuesta UIA: cae la confianza industrial para 2027",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
       "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/04/la-ocde-recorto-la-proyeccion-de-crecimiento-para-la-argentina-la-mejora-seria-menor-al-1-en-2026/"
+      "url": "https://infobae.com/economia/2026/12/04/el-desencanto-industrial-dos-de-cada-tres-empresarios-creen-que-el-pais-esta-peor-que-hace-un-ano-y-cae-la-confianza-para-2027"
     },
     {
       "fecha": "2026-12-04",
-      "categoria": "Social y cultural",
-      "impacto": "bajo",
-      "efecto": "positivo",
-      "titulo": "Entre Ríos amplía su crédito hipotecario con tasa subsidiada a empleados privados",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Génesis 24",
-      "url": "https://genesis24.net/2026/12/04/frigerio-anuncio-que-se-amplian-los-creditos-hipotecarios-para-el-sector-publico-y-privado/"
+      "categoria": "Laboral",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El medio aguinaldo de diciembre vence el 18",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "Mundo Empresarial",
+      "url": "https://mundoempresarial.ar/aguinaldo-de-diciembre-empresas-al-limite-por-el-pago-obligatorio/"
     },
     {
       "fecha": "2026-12-04",
@@ -37,7 +67,7 @@
       "impacto": "alto",
       "efecto": "negativo",
       "titulo": "REM: el mercado sube a 31,1% la inflación esperada para 2026",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
       "fuente": "Ámbito",
       "url": "https://www.ambito.com/economia/gurues-la-city-empeoraron-sus-pronosticos-2026-inflacion-del-311-y-crecimiento-apenas-06-n6352822"
     },
@@ -47,7 +77,7 @@
       "impacto": "medio",
       "efecto": "positivo",
       "titulo": "El riesgo país cerró la semana en 923 puntos",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
       "fuente": "Noticias Argentinas",
       "url": "https://noticiasargentinas.com/economia/el-riesgo-pais-de-la-argentina-cerro-la-semana-en-923-puntos-basicos-_a6b132d6632f95e28b446a212"
     },
@@ -57,7 +87,7 @@
       "impacto": "medio",
       "efecto": "positivo",
       "titulo": "Córdoba capital lleva 20 expedientes urbanísticos a audiencia pública",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
       "fuente": "Municipalidad de Córdoba",
       "url": "https://cordoba.gob.ar/audiencia-publica-79/"
     },
@@ -67,7 +97,7 @@
       "impacto": "medio",
       "efecto": "positivo",
       "titulo": "Córdoba destina $6.257 millones a viviendas y obras urbanas en 35 localidades",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
       "fuente": "Carlos Paz Vivo",
       "url": "https://www.carlospazvivo.com/la-provincia-invertira-6-257-millones-en-viviendas-y-obras-urbanas-para-35-localidades/"
     },
@@ -77,9 +107,19 @@
       "impacto": "alto",
       "efecto": "positivo",
       "titulo": "ANSES amplía a $250.000 millones la cuarta licitación para créditos hipotecarios",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
       "fuente": "Infobae",
       "url": "https://www.infobae.com/economia/2026/12/04/el-gobierno-acelera-el-credito-hipotecario-subio-el-monto-de-la-licitacion-de-la-anses-para-fondear-a-los-bancos/"
+    },
+    {
+      "fecha": "2026-12-04",
+      "categoria": "Normativa",
+      "impacto": "bajo",
+      "efecto": "positivo",
+      "titulo": "ARCA prepara el uso de saldos a favor de pymes para pagar deudas aduaneras",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "El Cronista",
+      "url": "https://www.cronista.com/economia-politica/saldos-a-favor-arca-avanza-con-una-medida-clave-para-pymes-anunciada-por-caputo/"
     },
     {
       "fecha": "2026-12-04",
@@ -87,69 +127,29 @@
       "impacto": "bajo",
       "efecto": "neutro",
       "titulo": "El dólar oficial sigue en $1.645 y el BCRA suma US$99 millones comprados en diciembre",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
       "fuente": "Dólar Hoy",
       "url": "https://dolarhoy.com/dolar/el-dolar-oficial-arranca-en-su-record-de-1-645-y-el-bcra-ya-compro-us-99-millones-en-diciembre-20261241150"
     },
     {
-      "fecha": "2026-12-03",
-      "categoria": "Córdoba",
+      "fecha": "2026-12-04",
+      "categoria": "Laboral",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "La CGT confirmó un paro de cuatro horas para el 21 de diciembre",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "Noticias de la Calle",
+      "url": "https://www.noticiasdelacalle.com.ar/noticias/2026/12/04/211532-la-cgt-confirmo-la-fecha-del-nuevo-paro-sera-de-4-horas-el-21-de-diciembre"
+    },
+    {
+      "fecha": "2026-12-04",
+      "categoria": "Social y cultural",
       "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "Córdoba arranca diciembre con combustibles casi sin cambios",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/combustibles-cordoba-precios-nafta-3/"
-    },
-    {
-      "fecha": "2026-12-03",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "El dólar minorista marcó $1.645 y el riesgo país cerró en 984 puntos",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/economia/el-dolar-alcanzo-un-nuevo-maximo-y-el-riesgo-pais-revirtio-la-suba-aFhXU6B21Uuf"
-    },
-    {
-      "fecha": "2026-12-03",
-      "categoria": "Materiales",
-      "impacto": "alto",
-      "efecto": "neutro",
-      "titulo": "Cemento: en noviembre los despachos subieron 2,2% interanual",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "NewsDigitales",
-      "url": "https://www.newsdigitales.com/economia/351649-repunte-en-los-despachos-de-cemento-en-noviembre-un-respiro-para-un-sector-muy-golpeado/"
-    },
-    {
-      "fecha": "2026-12-03",
-      "categoria": "Política",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "El Senado empezó a tratar el Presupuesto 2027",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "InfoRegión",
-      "url": "https://www.inforegion.com.ar/2026/12/03/el-senado-comienza-a-debatir-el-presupuesto-2027-con-foco-en-el-financiamiento-universitario/"
-    },
-    {
-      "fecha": "2026-12-03",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "La mora de las familias bajó en octubre, pero subió la de las empresas",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/morosidad-familias-bcra"
-    },
-    {
-      "fecha": "2026-12-03",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "El crédito al sector privado no repuntó con fuerza en noviembre",
-      "paraVos": "Dato que puede afectar costos o demanda en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/03/un-motor-clave-de-la-economia-siguio-sin-mostrar-senales-de-repunte-en-noviembre-y-complica-la-velocidad-de-la-reactivacion/"
+      "efecto": "positivo",
+      "titulo": "Entre Ríos amplía su crédito hipotecario con tasa subsidiada a empleados privados",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "Génesis 24",
+      "url": "https://genesis24.net/2026/12/04/frigerio-anuncio-que-se-amplian-los-creditos-hipotecarios-para-el-sector-publico-y-privado/"
     }
   ]
 }
