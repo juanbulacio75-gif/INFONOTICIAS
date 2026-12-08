@@ -1,25 +1,25 @@
 {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-08",
   "noticias": [
     {
-      "fecha": "2026-12-05",
-      "categoria": "Laboral",
+      "fecha": "2026-12-06",
+      "categoria": "Política",
       "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Informe del IAG: industria y construcción perdieron 404.000 puestos en tres años",
+      "efecto": "neutro",
+      "titulo": "Presupuesto 2027: dictamen el 10/12 y sesión en el Senado el 17/12",
       "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "InfoBAN",
-      "url": "https://www.infoban.com.ar/05/12/2026/la-industria-y-la-construccion-perdieron-404-mil-puestos-de-trabajo-y-casi-6-millones-de-personas-estan-endeudadas-en-mora/"
+      "fuente": "Canal 26",
+      "url": "https://www.canal26.com/politica/2026/12/06/presupuesto-2027-semana-decisiva-en-el-senado-por-la-disputa-del-financiamiento-universitario/"
     },
     {
-      "fecha": "2026-12-05",
+      "fecha": "2026-12-06",
       "categoria": "Economía",
-      "impacto": "bajo",
+      "impacto": "medio",
       "efecto": "neutro",
-      "titulo": "INDEC publica el 9/12 la actividad de la construcción y el 17/12 su costo",
+      "titulo": "El INDEC publica la inflación de noviembre el 15/12; el REM espera 1,8%",
       "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "INDEC",
-      "url": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_2sem2026.pdf"
+      "fuente": "Canal 26",
+      "url": "https://www.canal26.com/economia/2026/12/06/tras-el-22-de-octubre-el-indec-se-prepara-para-difundir-la-inflacion-de-noviembre-que-estiman-los-analistas/"
     },
     {
       "fecha": "2026-12-05",
@@ -42,24 +42,34 @@
       "url": "https://www.infobae.com/economia/2026/12/05/semana-financiera-el-riesgo-pais-bajo-tras-varias-ruedas-de-tension-el-dolar-siguio-firme-y-las-acciones-rebotaron-al-cierre/"
     },
     {
-      "fecha": "2026-12-04",
-      "categoria": "Economía",
+      "fecha": "2026-12-05",
+      "categoria": "Laboral",
       "impacto": "medio",
       "efecto": "negativo",
-      "titulo": "Encuesta UIA: cae la confianza industrial para 2027",
+      "titulo": "Informe del IAG: industria y construcción perdieron 404.000 puestos en tres años",
       "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://infobae.com/economia/2026/12/04/el-desencanto-industrial-dos-de-cada-tres-empresarios-creen-que-el-pais-esta-peor-que-hace-un-ano-y-cae-la-confianza-para-2027"
+      "fuente": "InfoBAN",
+      "url": "https://www.infoban.com.ar/05/12/2026/la-industria-y-la-construccion-perdieron-404-mil-puestos-de-trabajo-y-casi-6-millones-de-personas-estan-endeudadas-en-mora/"
+    },
+    {
+      "fecha": "2026-12-05",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "INDEC publica el 9/12 la actividad de la construcción y el 17/12 su costo",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "INDEC",
+      "url": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_2sem2026.pdf"
     },
     {
       "fecha": "2026-12-04",
-      "categoria": "Laboral",
-      "impacto": "medio",
+      "categoria": "Economía",
+      "impacto": "bajo",
       "efecto": "neutro",
-      "titulo": "El medio aguinaldo de diciembre vence el 18",
+      "titulo": "Semana corta: lunes 7 no laborable y martes 8 feriado, con bancos cerrados",
       "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Mundo Empresarial",
-      "url": "https://mundoempresarial.ar/aguinaldo-de-diciembre-empresas-al-limite-por-el-pago-obligatorio/"
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/economia/el-riesgo-pais-baja-a-969-puntos-y-el-dolar-vuelve-a-1645-mientras-el-mercado-se-prepara-para-los-feriados-aeXHT8I7ljiE"
     },
     {
       "fecha": "2026-12-04",
@@ -75,61 +85,11 @@
       "fecha": "2026-12-04",
       "categoria": "Economía",
       "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "El riesgo país cerró la semana en 923 puntos",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Noticias Argentinas",
-      "url": "https://noticiasargentinas.com/economia/el-riesgo-pais-de-la-argentina-cerro-la-semana-en-923-puntos-basicos-_a6b132d6632f95e28b446a212"
-    },
-    {
-      "fecha": "2026-12-04",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Córdoba capital lleva 20 expedientes urbanísticos a audiencia pública",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Municipalidad de Córdoba",
-      "url": "https://cordoba.gob.ar/audiencia-publica-79/"
-    },
-    {
-      "fecha": "2026-12-04",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Córdoba destina $6.257 millones a viviendas y obras urbanas en 35 localidades",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Carlos Paz Vivo",
-      "url": "https://www.carlospazvivo.com/la-provincia-invertira-6-257-millones-en-viviendas-y-obras-urbanas-para-35-localidades/"
-    },
-    {
-      "fecha": "2026-12-04",
-      "categoria": "Economía",
-      "impacto": "alto",
-      "efecto": "positivo",
-      "titulo": "ANSES amplía a $250.000 millones la cuarta licitación para créditos hipotecarios",
+      "efecto": "negativo",
+      "titulo": "La OCDE recortó a 0,8% el crecimiento argentino de 2026 y subió la inflación a 33%",
       "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
       "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/04/el-gobierno-acelera-el-credito-hipotecario-subio-el-monto-de-la-licitacion-de-la-anses-para-fondear-a-los-bancos/"
-    },
-    {
-      "fecha": "2026-12-04",
-      "categoria": "Normativa",
-      "impacto": "bajo",
-      "efecto": "positivo",
-      "titulo": "ARCA prepara el uso de saldos a favor de pymes para pagar deudas aduaneras",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "El Cronista",
-      "url": "https://www.cronista.com/economia-politica/saldos-a-favor-arca-avanza-con-una-medida-clave-para-pymes-anunciada-por-caputo/"
-    },
-    {
-      "fecha": "2026-12-04",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "El dólar oficial sigue en $1.645 y el BCRA suma US$99 millones comprados en diciembre",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Dólar Hoy",
-      "url": "https://dolarhoy.com/dolar/el-dolar-oficial-arranca-en-su-record-de-1-645-y-el-bcra-ya-compro-us-99-millones-en-diciembre-20261241150"
+      "url": "https://www.infobae.com/economia/2026/12/04/la-ocde-recorto-la-proyeccion-de-crecimiento-para-la-argentina-la-mejora-seria-menor-al-1-en-2026/"
     },
     {
       "fecha": "2026-12-04",
@@ -150,6 +110,46 @@
       "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
       "fuente": "Génesis 24",
       "url": "https://genesis24.net/2026/12/04/frigerio-anuncio-que-se-amplian-los-creditos-hipotecarios-para-el-sector-publico-y-privado/"
+    },
+    {
+      "fecha": "2026-12-04",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Encuesta UIA: cae la confianza industrial para 2027",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://infobae.com/economia/2026/12/04/el-desencanto-industrial-dos-de-cada-tres-empresarios-creen-que-el-pais-esta-peor-que-hace-un-ano-y-cae-la-confianza-para-2027"
+    },
+    {
+      "fecha": "2026-12-04",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "El riesgo país cerró la semana en 923 puntos",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "Noticias Argentinas",
+      "url": "https://noticiasargentinas.com/economia/el-riesgo-pais-de-la-argentina-cerro-la-semana-en-923-puntos-basicos-_a6b132d6632f95e28b446a212"
+    },
+    {
+      "fecha": "2026-12-04",
+      "categoria": "Laboral",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El medio aguinaldo de diciembre vence el 18",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "Mundo Empresarial",
+      "url": "https://mundoempresarial.ar/aguinaldo-de-diciembre-empresas-al-limite-por-el-pago-obligatorio/"
+    },
+    {
+      "fecha": "2026-12-04",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "El dólar oficial sigue en $1.645 y el BCRA suma US$99 millones comprados en diciembre",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "Dólar Hoy",
+      "url": "https://dolarhoy.com/dolar/el-dolar-oficial-arranca-en-su-record-de-1-645-y-el-bcra-ya-compro-us-99-millones-en-diciembre-20261241150"
     }
   ]
 }
