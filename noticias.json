@@ -1,15 +1,45 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "noticias": [
     {
-      "fecha": "2026-12-06",
-      "categoria": "Política",
-      "impacto": "medio",
+      "fecha": "2026-12-09",
+      "categoria": "Economía",
+      "impacto": "bajo",
       "efecto": "neutro",
-      "titulo": "Presupuesto 2027: dictamen el 10/12 y sesión en el Senado el 17/12",
+      "titulo": "Dólar: el oficial cotiza a $1.645 y el techo de la banda cambiaria es $1.994,71",
       "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Canal 26",
-      "url": "https://www.canal26.com/politica/2026/12/06/presupuesto-2027-semana-decisiva-en-el-senado-por-la-disputa-del-financiamiento-universitario/"
+      "fuente": "El Cronista",
+      "url": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-miercoles-9-de-diciembre-con-el-mep-y-el-ccl/"
+    },
+    {
+      "fecha": "2026-12-08",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Dólar: el blue opera a $1.660 y el CCL tiene una brecha de 7,9% con el oficial",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "Ámbito",
+      "url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-martes-8-diciembre-n6353519"
+    },
+    {
+      "fecha": "2026-12-08",
+      "categoria": "Córdoba",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Córdoba: el Presupuesto 2027 entra a comisiones el 15/12 y tendrá audiencia pública el 17/12",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "Rosario Finanzas",
+      "url": "https://rosariofinanzas.ar/noticias/cordoba-define-cronograma-del-presupuesto-2027-con-rebajas-impositivas-para-comercios-viviendas-y-vehiculos"
+    },
+    {
+      "fecha": "2026-12-06",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "negativo",
+      "titulo": "La producción de autos cayó 17,8% interanual en noviembre y 15,7% en el acumulado",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "HoyDía",
+      "url": "https://hoydia.com.ar/economia/produccion-automotriz-noviembre/"
     },
     {
       "fecha": "2026-12-06",
@@ -22,14 +52,14 @@
       "url": "https://www.canal26.com/economia/2026/12/06/tras-el-22-de-octubre-el-indec-se-prepara-para-difundir-la-inflacion-de-noviembre-que-estiman-los-analistas/"
     },
     {
-      "fecha": "2026-12-05",
-      "categoria": "Córdoba",
+      "fecha": "2026-12-06",
+      "categoria": "Política",
       "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Nuevocentro anunció una ampliación de 22.350 m² en Córdoba capital",
+      "efecto": "neutro",
+      "titulo": "Presupuesto 2027: dictamen el 10/12 y sesión en el Senado el 17/12",
       "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "El Doce / Mitelefe Córdoba",
-      "url": "https://cordoba.mitelefe.com/cordoba/nuevocentro-anuncio-una-ampliacion-de-22-350-metros-para-los-proximos-18-meses-pid2573895"
+      "fuente": "Canal 26",
+      "url": "https://www.canal26.com/politica/2026/12/06/presupuesto-2027-semana-decisiva-en-el-senado-por-la-disputa-del-financiamiento-universitario/"
     },
     {
       "fecha": "2026-12-05",
@@ -62,14 +92,34 @@
       "url": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_2sem2026.pdf"
     },
     {
+      "fecha": "2026-12-05",
+      "categoria": "Córdoba",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Nuevocentro anunció una ampliación de 22.350 m² en Córdoba capital",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "El Doce / Mitelefe Córdoba",
+      "url": "https://cordoba.mitelefe.com/cordoba/nuevocentro-anuncio-una-ampliacion-de-22-350-metros-para-los-proximos-18-meses-pid2573895"
+    },
+    {
       "fecha": "2026-12-04",
       "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "Semana corta: lunes 7 no laborable y martes 8 feriado, con bancos cerrados",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Encuesta UIA: cae la confianza industrial para 2027",
       "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/economia/el-riesgo-pais-baja-a-969-puntos-y-el-dolar-vuelve-a-1645-mientras-el-mercado-se-prepara-para-los-feriados-aeXHT8I7ljiE"
+      "fuente": "Infobae",
+      "url": "https://infobae.com/economia/2026/12/04/el-desencanto-industrial-dos-de-cada-tres-empresarios-creen-que-el-pais-esta-peor-que-hace-un-ano-y-cae-la-confianza-para-2027"
+    },
+    {
+      "fecha": "2026-12-04",
+      "categoria": "Laboral",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El medio aguinaldo de diciembre vence el 18",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "Mundo Empresarial",
+      "url": "https://mundoempresarial.ar/aguinaldo-de-diciembre-empresas-al-limite-por-el-pago-obligatorio/"
     },
     {
       "fecha": "2026-12-04",
@@ -85,46 +135,6 @@
       "fecha": "2026-12-04",
       "categoria": "Economía",
       "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "La OCDE recortó a 0,8% el crecimiento argentino de 2026 y subió la inflación a 33%",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/04/la-ocde-recorto-la-proyeccion-de-crecimiento-para-la-argentina-la-mejora-seria-menor-al-1-en-2026/"
-    },
-    {
-      "fecha": "2026-12-04",
-      "categoria": "Laboral",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "La CGT confirmó un paro de cuatro horas para el 21 de diciembre",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Noticias de la Calle",
-      "url": "https://www.noticiasdelacalle.com.ar/noticias/2026/12/04/211532-la-cgt-confirmo-la-fecha-del-nuevo-paro-sera-de-4-horas-el-21-de-diciembre"
-    },
-    {
-      "fecha": "2026-12-04",
-      "categoria": "Social y cultural",
-      "impacto": "bajo",
-      "efecto": "positivo",
-      "titulo": "Entre Ríos amplía su crédito hipotecario con tasa subsidiada a empleados privados",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Génesis 24",
-      "url": "https://genesis24.net/2026/12/04/frigerio-anuncio-que-se-amplian-los-creditos-hipotecarios-para-el-sector-publico-y-privado/"
-    },
-    {
-      "fecha": "2026-12-04",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Encuesta UIA: cae la confianza industrial para 2027",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://infobae.com/economia/2026/12/04/el-desencanto-industrial-dos-de-cada-tres-empresarios-creen-que-el-pais-esta-peor-que-hace-un-ano-y-cae-la-confianza-para-2027"
-    },
-    {
-      "fecha": "2026-12-04",
-      "categoria": "Economía",
-      "impacto": "medio",
       "efecto": "positivo",
       "titulo": "El riesgo país cerró la semana en 923 puntos",
       "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
@@ -133,23 +143,13 @@
     },
     {
       "fecha": "2026-12-04",
-      "categoria": "Laboral",
+      "categoria": "Córdoba",
       "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "El medio aguinaldo de diciembre vence el 18",
+      "efecto": "positivo",
+      "titulo": "Córdoba capital lleva 20 expedientes urbanísticos a audiencia pública",
       "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Mundo Empresarial",
-      "url": "https://mundoempresarial.ar/aguinaldo-de-diciembre-empresas-al-limite-por-el-pago-obligatorio/"
-    },
-    {
-      "fecha": "2026-12-04",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "El dólar oficial sigue en $1.645 y el BCRA suma US$99 millones comprados en diciembre",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Dólar Hoy",
-      "url": "https://dolarhoy.com/dolar/el-dolar-oficial-arranca-en-su-record-de-1-645-y-el-bcra-ya-compro-us-99-millones-en-diciembre-20261241150"
+      "fuente": "Municipalidad de Córdoba",
+      "url": "https://cordoba.gob.ar/audiencia-publica-79/"
     }
   ]
 }
