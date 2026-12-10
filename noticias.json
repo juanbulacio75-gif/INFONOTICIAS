@@ -1,6 +1,16 @@
 {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-10",
   "noticias": [
+    {
+      "fecha": "2026-12-09",
+      "categoria": "Economía",
+      "impacto": "alto",
+      "efecto": "negativo",
+      "titulo": "La construcción cayó 4,3% mensual en octubre y 3,2% interanual, según INDEC",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/economia/industria-construccion-octubre-indec/"
+    },
     {
       "fecha": "2026-12-09",
       "categoria": "Economía",
@@ -10,6 +20,26 @@
       "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
       "fuente": "El Cronista",
       "url": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-miercoles-9-de-diciembre-con-el-mep-y-el-ccl/"
+    },
+    {
+      "fecha": "2026-12-09",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Industria: el IPI de octubre subió 0,7% mensual pero cayó 2,7% interanual",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/economia/industria-construccion-octubre-indec/"
+    },
+    {
+      "fecha": "2026-12-09",
+      "categoria": "Córdoba",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Córdoba: la Legislatura aprobó en primera lectura el Presupuesto 2027 y el paquete fiscal",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "Legislatura de la Provincia de Córdoba",
+      "url": "https://legislaturacba.gob.ar/presupuesto-2027-la-legislatura-aprobo-el-paquete-fiscal-en-primera-lectura/"
     },
     {
       "fecha": "2026-12-08",
@@ -30,6 +60,16 @@
       "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
       "fuente": "Rosario Finanzas",
       "url": "https://rosariofinanzas.ar/noticias/cordoba-define-cronograma-del-presupuesto-2027-con-rebajas-impositivas-para-comercios-viviendas-y-vehiculos"
+    },
+    {
+      "fecha": "2026-12-08",
+      "categoria": "Córdoba",
+      "impacto": "bajo",
+      "efecto": "negativo",
+      "titulo": "Córdoba: elevan a juicio a un desarrollista acusado de estafas con casas en Steel Frame, Wood y Emmedue",
+      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "fuente": "La Voz (vía Examedia)",
+      "url": "https://examedia.com.ar/portada/post/88385005"
     },
     {
       "fecha": "2026-12-06",
@@ -110,46 +150,6 @@
       "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
       "fuente": "Infobae",
       "url": "https://infobae.com/economia/2026/12/04/el-desencanto-industrial-dos-de-cada-tres-empresarios-creen-que-el-pais-esta-peor-que-hace-un-ano-y-cae-la-confianza-para-2027"
-    },
-    {
-      "fecha": "2026-12-04",
-      "categoria": "Laboral",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "El medio aguinaldo de diciembre vence el 18",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Mundo Empresarial",
-      "url": "https://mundoempresarial.ar/aguinaldo-de-diciembre-empresas-al-limite-por-el-pago-obligatorio/"
-    },
-    {
-      "fecha": "2026-12-04",
-      "categoria": "Economía",
-      "impacto": "alto",
-      "efecto": "negativo",
-      "titulo": "REM: el mercado sube a 31,1% la inflación esperada para 2026",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Ámbito",
-      "url": "https://www.ambito.com/economia/gurues-la-city-empeoraron-sus-pronosticos-2026-inflacion-del-311-y-crecimiento-apenas-06-n6352822"
-    },
-    {
-      "fecha": "2026-12-04",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "El riesgo país cerró la semana en 923 puntos",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Noticias Argentinas",
-      "url": "https://noticiasargentinas.com/economia/el-riesgo-pais-de-la-argentina-cerro-la-semana-en-923-puntos-basicos-_a6b132d6632f95e28b446a212"
-    },
-    {
-      "fecha": "2026-12-04",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Córdoba capital lleva 20 expedientes urbanísticos a audiencia pública",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Municipalidad de Córdoba",
-      "url": "https://cordoba.gob.ar/audiencia-publica-79/"
     }
   ]
 }
