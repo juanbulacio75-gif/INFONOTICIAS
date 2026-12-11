@@ -1,13 +1,43 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "noticias": [
+    {
+      "fecha": "2026-12-10",
+      "categoria": "Materiales",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Índice Construya: las ventas de insumos subieron 12,4% interanual en noviembre y cortaron cinco meses de caída",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "El Diario",
+      "url": "https://www.eldiario.com.ar/2026/12/10/materiales-de-construccion-el-repunte-de-noviembre-corto-cinco-meses-de-caida/"
+    },
+    {
+      "fecha": "2026-12-10",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "ANSES adjudicó $250.000 millones a 12 bancos para hipotecarios, con ofertas por $357.000 millones",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Ámbito",
+      "url": "https://www.ambito.com/negocios/el-gobierno-volvio-inyectar-fondos-creditos-hipotecarios-que-bancos-reciben-el-dinero-y-que-tasas-ofrecen-n6354608"
+    },
+    {
+      "fecha": "2026-12-10",
+      "categoria": "Política",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Senado: firmó el dictamen del Presupuesto 2027 con $9,3 billones para universidades",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "iProfesional",
+      "url": "https://www.iprofesional.com/politica/471729-el-presupuesto-logro-dictamen-con-un-preacuerdo-gobierno-universidades-cuando-se-vota"
+    },
     {
       "fecha": "2026-12-09",
       "categoria": "Economía",
       "impacto": "alto",
       "efecto": "negativo",
       "titulo": "La construcción cayó 4,3% mensual en octubre y 3,2% interanual, según INDEC",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "Hoy Día Córdoba",
       "url": "https://hoydia.com.ar/economia/industria-construccion-octubre-indec/"
     },
@@ -17,19 +47,9 @@
       "impacto": "bajo",
       "efecto": "neutro",
       "titulo": "Dólar: el oficial cotiza a $1.645 y el techo de la banda cambiaria es $1.994,71",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "El Cronista",
       "url": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-miercoles-9-de-diciembre-con-el-mep-y-el-ccl/"
-    },
-    {
-      "fecha": "2026-12-09",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "Industria: el IPI de octubre subió 0,7% mensual pero cayó 2,7% interanual",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/industria-construccion-octubre-indec/"
     },
     {
       "fecha": "2026-12-09",
@@ -37,9 +57,39 @@
       "impacto": "medio",
       "efecto": "positivo",
       "titulo": "Córdoba: la Legislatura aprobó en primera lectura el Presupuesto 2027 y el paquete fiscal",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "Legislatura de la Provincia de Córdoba",
       "url": "https://legislaturacba.gob.ar/presupuesto-2027-la-legislatura-aprobo-el-paquete-fiscal-en-primera-lectura/"
+    },
+    {
+      "fecha": "2026-12-09",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Permisos de edificación: la superficie autorizada cayó 10,4% interanual, tercer mes seguido a la baja",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Ámbito",
+      "url": "https://www.ambito.com/economia/la-construccion-se-hundio-43-mensual-octubre-y-los-empresarios-no-preven-una-recuperacion-el-corto-plazo-n6354164"
+    },
+    {
+      "fecha": "2026-12-09",
+      "categoria": "Materiales",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Insumos de la construcción: en octubre cayeron ladrillos, cales y cemento; el yeso acumula -10,8% en el año",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Ámbito",
+      "url": "https://www.ambito.com/economia/la-construccion-se-hundio-43-mensual-octubre-y-los-empresarios-no-preven-una-recuperacion-el-corto-plazo-n6354164"
+    },
+    {
+      "fecha": "2026-12-09",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Industria: el IPI de octubre subió 0,7% mensual pero cayó 2,7% interanual",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/economia/industria-construccion-octubre-indec/"
     },
     {
       "fecha": "2026-12-08",
@@ -47,7 +97,7 @@
       "impacto": "bajo",
       "efecto": "neutro",
       "titulo": "Dólar: el blue opera a $1.660 y el CCL tiene una brecha de 7,9% con el oficial",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "Ámbito",
       "url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-martes-8-diciembre-n6353519"
     },
@@ -57,7 +107,7 @@
       "impacto": "medio",
       "efecto": "positivo",
       "titulo": "Córdoba: el Presupuesto 2027 entra a comisiones el 15/12 y tendrá audiencia pública el 17/12",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "Rosario Finanzas",
       "url": "https://rosariofinanzas.ar/noticias/cordoba-define-cronograma-del-presupuesto-2027-con-rebajas-impositivas-para-comercios-viviendas-y-vehiculos"
     },
@@ -67,9 +117,19 @@
       "impacto": "bajo",
       "efecto": "negativo",
       "titulo": "Córdoba: elevan a juicio a un desarrollista acusado de estafas con casas en Steel Frame, Wood y Emmedue",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "La Voz (vía Examedia)",
       "url": "https://examedia.com.ar/portada/post/88385005"
+    },
+    {
+      "fecha": "2026-12-08",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Consultoras estiman una inflación de noviembre entre 1,6% y 1,9%, antes del dato oficial del 15/12",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "La Gaceta",
+      "url": "https://www.lagaceta.com.ar/nota/1165933/economia/inflacion-noviembre-2026-cuanto-aumentaron-precios-segun-consultoras.html"
     },
     {
       "fecha": "2026-12-06",
@@ -77,7 +137,7 @@
       "impacto": "bajo",
       "efecto": "negativo",
       "titulo": "La producción de autos cayó 17,8% interanual en noviembre y 15,7% en el acumulado",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "HoyDía",
       "url": "https://hoydia.com.ar/economia/produccion-automotriz-noviembre/"
     },
@@ -87,69 +147,9 @@
       "impacto": "medio",
       "efecto": "neutro",
       "titulo": "El INDEC publica la inflación de noviembre el 15/12; el REM espera 1,8%",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "Canal 26",
       "url": "https://www.canal26.com/economia/2026/12/06/tras-el-22-de-octubre-el-indec-se-prepara-para-difundir-la-inflacion-de-noviembre-que-estiman-los-analistas/"
-    },
-    {
-      "fecha": "2026-12-06",
-      "categoria": "Política",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "Presupuesto 2027: dictamen el 10/12 y sesión en el Senado el 17/12",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Canal 26",
-      "url": "https://www.canal26.com/politica/2026/12/06/presupuesto-2027-semana-decisiva-en-el-senado-por-la-disputa-del-financiamiento-universitario/"
-    },
-    {
-      "fecha": "2026-12-05",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Las tasas de caución subieron a 25,5% en la semana, con el dólar mayorista en un nuevo máximo",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/05/semana-financiera-el-riesgo-pais-bajo-tras-varias-ruedas-de-tension-el-dolar-siguio-firme-y-las-acciones-rebotaron-al-cierre/"
-    },
-    {
-      "fecha": "2026-12-05",
-      "categoria": "Laboral",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Informe del IAG: industria y construcción perdieron 404.000 puestos en tres años",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "InfoBAN",
-      "url": "https://www.infoban.com.ar/05/12/2026/la-industria-y-la-construccion-perdieron-404-mil-puestos-de-trabajo-y-casi-6-millones-de-personas-estan-endeudadas-en-mora/"
-    },
-    {
-      "fecha": "2026-12-05",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "INDEC publica el 9/12 la actividad de la construcción y el 17/12 su costo",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "INDEC",
-      "url": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_2sem2026.pdf"
-    },
-    {
-      "fecha": "2026-12-05",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Nuevocentro anunció una ampliación de 22.350 m² en Córdoba capital",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "El Doce / Mitelefe Córdoba",
-      "url": "https://cordoba.mitelefe.com/cordoba/nuevocentro-anuncio-una-ampliacion-de-22-350-metros-para-los-proximos-18-meses-pid2573895"
-    },
-    {
-      "fecha": "2026-12-04",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Encuesta UIA: cae la confianza industrial para 2027",
-      "paraVos": "Puede influir en la demanda y los costos de la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://infobae.com/economia/2026/12/04/el-desencanto-industrial-dos-de-cada-tres-empresarios-creen-que-el-pais-esta-peor-que-hace-un-ano-y-cae-la-confianza-para-2027"
     }
   ]
 }
