@@ -1,6 +1,56 @@
 {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-12",
   "noticias": [
+    {
+      "fecha": "2026-12-11",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Hipotecarios UVA: las tasas van de 6,7% en Banco Nación a 12% en Brubank",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "La Gaceta",
+      "url": "https://www.lagaceta.com.ar/nota/1166565/economia/gobierno-inyecto-otros-250000-millones-para-creditos-hipotecarios-bancos-ofrecen-tasas-mas-bajas.html"
+    },
+    {
+      "fecha": "2026-12-11",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "negativo",
+      "titulo": "Referente de la Cámara de la Construcción en Formosa no ve recuperación para 2027",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "GuauFormosa",
+      "url": "https://www.guauformosa.com.ar/noticias/2026/12/11/43701-la-construccion-acumula-diez-meses-de-caida-y-no-espera-una-recuperacion-para-el-2027"
+    },
+    {
+      "fecha": "2026-12-11",
+      "categoria": "Córdoba",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Marcos Juárez: la Provincia anunció 20 viviendas Córdoba Hogar, gas natural y adoquinado",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "El Monterizo",
+      "url": "https://elmonterizo.com/llaryora-en-marcos-juarez-la-cifra-que-anuncio-para-el-ipea-209-y-el-detalle-que-lo-dejo-conforme"
+    },
+    {
+      "fecha": "2026-12-11",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "El riesgo país subió a 932 puntos y el dólar mayorista se mantuvo en $1.629",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/11/el-riesgo-pais-anota-una-leve-suba-y-el-dolar-opera-calmo-a-la-espera-de-una-licitacion-clave/"
+    },
+    {
+      "fecha": "2026-12-11",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El Tesoro renovó el 91,28% de los vencimientos en la última licitación del año",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/economia/el-gobierno-renovo-el-91-de-los-vencimientos-y-adjudico-1359-billones-en-la-licitacion-anjuo8A0XKoE"
+    },
     {
       "fecha": "2026-12-10",
       "categoria": "Materiales",
@@ -10,6 +60,16 @@
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "El Diario",
       "url": "https://www.eldiario.com.ar/2026/12/10/materiales-de-construccion-el-repunte-de-noviembre-corto-cinco-meses-de-caida/"
+    },
+    {
+      "fecha": "2026-12-10",
+      "categoria": "Normativa",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Córdoba: el Concejo aprobó el nuevo Código de Habilitaciones, que unifica ocho ordenanzas y acelera trámites comerciales",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/hoy-cordoba/concejo-deliberante-aprobo-nuevo-codigo-de-habilitaciones-que-cambia-comercios/"
     },
     {
       "fecha": "2026-12-10",
@@ -30,6 +90,16 @@
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "iProfesional",
       "url": "https://www.iprofesional.com/politica/471729-el-presupuesto-logro-dictamen-con-un-preacuerdo-gobierno-universidades-cuando-se-vota"
+    },
+    {
+      "fecha": "2026-12-10",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "La inflación porteña de noviembre fue de 1,6% y 31,5% interanual",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobrisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/10/117693-la-inflacion-de-noviembre-en-la-ciudad-de-buenos-aires-fue-del-1_6por_ciento"
     },
     {
       "fecha": "2026-12-09",
@@ -80,76 +150,6 @@
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "Ámbito",
       "url": "https://www.ambito.com/economia/la-construccion-se-hundio-43-mensual-octubre-y-los-empresarios-no-preven-una-recuperacion-el-corto-plazo-n6354164"
-    },
-    {
-      "fecha": "2026-12-09",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "Industria: el IPI de octubre subió 0,7% mensual pero cayó 2,7% interanual",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/industria-construccion-octubre-indec/"
-    },
-    {
-      "fecha": "2026-12-08",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "Dólar: el blue opera a $1.660 y el CCL tiene una brecha de 7,9% con el oficial",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Ámbito",
-      "url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-martes-8-diciembre-n6353519"
-    },
-    {
-      "fecha": "2026-12-08",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Córdoba: el Presupuesto 2027 entra a comisiones el 15/12 y tendrá audiencia pública el 17/12",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Rosario Finanzas",
-      "url": "https://rosariofinanzas.ar/noticias/cordoba-define-cronograma-del-presupuesto-2027-con-rebajas-impositivas-para-comercios-viviendas-y-vehiculos"
-    },
-    {
-      "fecha": "2026-12-08",
-      "categoria": "Córdoba",
-      "impacto": "bajo",
-      "efecto": "negativo",
-      "titulo": "Córdoba: elevan a juicio a un desarrollista acusado de estafas con casas en Steel Frame, Wood y Emmedue",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "La Voz (vía Examedia)",
-      "url": "https://examedia.com.ar/portada/post/88385005"
-    },
-    {
-      "fecha": "2026-12-08",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "Consultoras estiman una inflación de noviembre entre 1,6% y 1,9%, antes del dato oficial del 15/12",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "La Gaceta",
-      "url": "https://www.lagaceta.com.ar/nota/1165933/economia/inflacion-noviembre-2026-cuanto-aumentaron-precios-segun-consultoras.html"
-    },
-    {
-      "fecha": "2026-12-06",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "negativo",
-      "titulo": "La producción de autos cayó 17,8% interanual en noviembre y 15,7% en el acumulado",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "HoyDía",
-      "url": "https://hoydia.com.ar/economia/produccion-automotriz-noviembre/"
-    },
-    {
-      "fecha": "2026-12-06",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "El INDEC publica la inflación de noviembre el 15/12; el REM espera 1,8%",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Canal 26",
-      "url": "https://www.canal26.com/economia/2026/12/06/tras-el-22-de-octubre-el-indec-se-prepara-para-difundir-la-inflacion-de-noviembre-que-estiman-los-analistas/"
     }
   ]
 }
