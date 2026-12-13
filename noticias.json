@@ -1,6 +1,56 @@
 {
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-13",
   "noticias": [
+    {
+      "fecha": "2026-12-13",
+      "categoria": "Córdoba",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Temporal en Córdoba: granizo, anegamientos y techos volados, con alerta naranja este domingo",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/sociedad/2026/12/13/granizo-calles-convertidas-en-rios-y-fuertes-vientos-asi-fue-el-paso-del-temporal-en-cordoba/"
+    },
+    {
+      "fecha": "2026-12-12",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "El mercado recorta el crecimiento esperado: 0,6% en 2026 y 1,7% en 2027",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/12/recesion-pasajera-o-estancamiento-como-terminara-la-actividad-economica-este-ano-y-los-factores-que-condicionan-el-2027/"
+    },
+    {
+      "fecha": "2026-12-12",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Proyección 2027: inflación de 24% y dólar oficial con pico de $2.105 en octubre",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Ámbito",
+      "url": "https://ambito.com/economia/las-proyecciones-los-expertos-el-2027-blindar-inversiones-el-ano-electoral-n6355282"
+    },
+    {
+      "fecha": "2026-12-12",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "El dólar mayorista sube 12% en el año, menos de la mitad que la inflación",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "MDZ",
+      "url": "https://www.mdzol.com/economia/2026/12/12/dolar-inflacion-y-elecciones-las-senales-que-observa-el-mercado-para-2027-2001733.html"
+    },
+    {
+      "fecha": "2026-12-11",
+      "categoria": "Córdoba",
+      "impacto": "bajo",
+      "efecto": "positivo",
+      "titulo": "Marcos Juárez: Llaryora destacó una obra energética de casi $30.000 millones",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Red Panorama",
+      "url": "https://redpanorama.com.ar/llaryora-respaldo-a-font-y-ratifico-obras-para-marcos-juarez/"
+    },
     {
       "fecha": "2026-12-11",
       "categoria": "Economía",
@@ -100,56 +150,6 @@
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "Infobrisas",
       "url": "https://www.infobrisas.com/noticias/2026/12/10/117693-la-inflacion-de-noviembre-en-la-ciudad-de-buenos-aires-fue-del-1_6por_ciento"
-    },
-    {
-      "fecha": "2026-12-09",
-      "categoria": "Economía",
-      "impacto": "alto",
-      "efecto": "negativo",
-      "titulo": "La construcción cayó 4,3% mensual en octubre y 3,2% interanual, según INDEC",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/industria-construccion-octubre-indec/"
-    },
-    {
-      "fecha": "2026-12-09",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "Dólar: el oficial cotiza a $1.645 y el techo de la banda cambiaria es $1.994,71",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "El Cronista",
-      "url": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-miercoles-9-de-diciembre-con-el-mep-y-el-ccl/"
-    },
-    {
-      "fecha": "2026-12-09",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Córdoba: la Legislatura aprobó en primera lectura el Presupuesto 2027 y el paquete fiscal",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Legislatura de la Provincia de Córdoba",
-      "url": "https://legislaturacba.gob.ar/presupuesto-2027-la-legislatura-aprobo-el-paquete-fiscal-en-primera-lectura/"
-    },
-    {
-      "fecha": "2026-12-09",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Permisos de edificación: la superficie autorizada cayó 10,4% interanual, tercer mes seguido a la baja",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Ámbito",
-      "url": "https://www.ambito.com/economia/la-construccion-se-hundio-43-mensual-octubre-y-los-empresarios-no-preven-una-recuperacion-el-corto-plazo-n6354164"
-    },
-    {
-      "fecha": "2026-12-09",
-      "categoria": "Materiales",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Insumos de la construcción: en octubre cayeron ladrillos, cales y cemento; el yeso acumula -10,8% en el año",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Ámbito",
-      "url": "https://www.ambito.com/economia/la-construccion-se-hundio-43-mensual-octubre-y-los-empresarios-no-preven-una-recuperacion-el-corto-plazo-n6354164"
     }
   ]
 }
