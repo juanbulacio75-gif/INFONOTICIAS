@@ -1,6 +1,66 @@
 {
-  "actualizado": "2026-12-13",
+  "actualizado": "2026-12-14",
   "noticias": [
+    {
+      "fecha": "2026-12-14",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "El Tesoro busca dólares para pagar US$4.400 millones en enero",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/14/ansiedad-financiera-los-dolares-que-llegan-esta-semana-para-afrontar-los-vencimientos-de-enero/"
+    },
+    {
+      "fecha": "2026-12-14",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Para diciembre proyectan una inflación de entre 1,6% y 1,9%",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/14/inflacion-de-noviembre-el-dato-que-se-conocera-esta-semana-y-que-se-proyecta-para-diciembre/"
+    },
+    {
+      "fecha": "2026-12-14",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Dólar: la semana arranca con el oficial BNA a $1.655 y el blue a $1.680",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "El Cronista",
+      "url": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-lunes-14-de-diciembre-con-el-mep-y-el-ccl/"
+    },
+    {
+      "fecha": "2026-12-14",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Consultoras ven mejor actividad, pero la construcción todavía no repunta",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/14/aunque-creen-que-cedio-el-riesgo-politico-interno-las-predicciones-de-las-consultoras-no-van-mas-alla-de-octubre/"
+    },
+    {
+      "fecha": "2026-12-13",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El mercado proyecta para fines de 2027 un dólar a $2.028 e inflación de 23,2%",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/13/que-pasara-con-el-dolar-la-inflacion-y-la-economia-despues-de-las-elecciones-presidenciales-segun-los-principales-analistas/"
+    },
+    {
+      "fecha": "2026-12-13",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "El saldo de créditos hipotecarios creció 3,4% en noviembre",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Prensa Libre",
+      "url": "https://prensalibreonline.com.ar/buenos-aires/credito-al-sector-privado-crecio-08-en-noviembre-y-los-hipotecarios-suben"
+    },
     {
       "fecha": "2026-12-13",
       "categoria": "Córdoba",
@@ -10,6 +70,46 @@
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "Infobae",
       "url": "https://www.infobae.com/sociedad/2026/12/13/granizo-calles-convertidas-en-rios-y-fuertes-vientos-asi-fue-el-paso-del-temporal-en-cordoba/"
+    },
+    {
+      "fecha": "2026-12-13",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Estiman que la actividad volvió a crecer en el último trimestre",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/13/el-gobierno-cierra-el-ano-con-mejor-animo-inflacion-en-baja-rebote-de-actividad-avances-legislativos-y-mejora-de-la-imagen/"
+    },
+    {
+      "fecha": "2026-12-12",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El riesgo país cerró la semana en 940 puntos y el mayorista tocó $1.629",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/12/semana-financiera-el-riesgo-pais-se-consolido-por-encima-de-los-900-puntos-y-el-dolar-alcanzo-un-nuevo-maximo/"
+    },
+    {
+      "fecha": "2026-12-12",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Redrado advierte que la construcción quedaría rezagada en 2027",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "El Cronista",
+      "url": "https://www.cronista.com/economia-politica/martin-redrado-advirtio-sobre-los-dos-riesgos-que-enfrenta-la-economia-de-milei-no-hay-que-volver/"
+    },
+    {
+      "fecha": "2026-12-12",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Proyección 2027: inflación de 24% y dólar oficial con pico de $2.105 en octubre",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Ámbito",
+      "url": "https://ambito.com/economia/las-proyecciones-los-expertos-el-2027-blindar-inversiones-el-ano-electoral-n6355282"
     },
     {
       "fecha": "2026-12-12",
@@ -26,10 +126,10 @@
       "categoria": "Economía",
       "impacto": "medio",
       "efecto": "neutro",
-      "titulo": "Proyección 2027: inflación de 24% y dólar oficial con pico de $2.105 en octubre",
+      "titulo": "Hipotecarios: cuánto hay que ganar para acceder en diciembre",
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Ámbito",
-      "url": "https://ambito.com/economia/las-proyecciones-los-expertos-el-2027-blindar-inversiones-el-ano-electoral-n6355282"
+      "fuente": "iProfesional",
+      "url": "https://www.iprofesional.com/realestate/471330-ingresos-minimos-para-poder-sacar-credito-hipotecario-en-diciembre-2026"
     },
     {
       "fecha": "2026-12-12",
@@ -42,114 +142,14 @@
       "url": "https://www.mdzol.com/economia/2026/12/12/dolar-inflacion-y-elecciones-las-senales-que-observa-el-mercado-para-2027-2001733.html"
     },
     {
-      "fecha": "2026-12-11",
+      "fecha": "2026-12-12",
       "categoria": "Córdoba",
-      "impacto": "bajo",
-      "efecto": "positivo",
-      "titulo": "Marcos Juárez: Llaryora destacó una obra energética de casi $30.000 millones",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Red Panorama",
-      "url": "https://redpanorama.com.ar/llaryora-respaldo-a-font-y-ratifico-obras-para-marcos-juarez/"
-    },
-    {
-      "fecha": "2026-12-11",
-      "categoria": "Economía",
       "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Hipotecarios UVA: las tasas van de 6,7% en Banco Nación a 12% en Brubank",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "La Gaceta",
-      "url": "https://www.lagaceta.com.ar/nota/1166565/economia/gobierno-inyecto-otros-250000-millones-para-creditos-hipotecarios-bancos-ofrecen-tasas-mas-bajas.html"
-    },
-    {
-      "fecha": "2026-12-11",
-      "categoria": "Economía",
-      "impacto": "bajo",
       "efecto": "negativo",
-      "titulo": "Referente de la Cámara de la Construcción en Formosa no ve recuperación para 2027",
+      "titulo": "Córdoba: UOCRA advierte que la construcción privada no repunta y mira con preocupación 2027",
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "GuauFormosa",
-      "url": "https://www.guauformosa.com.ar/noticias/2026/12/11/43701-la-construccion-acumula-diez-meses-de-caida-y-no-espera-una-recuperacion-para-el-2027"
-    },
-    {
-      "fecha": "2026-12-11",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Marcos Juárez: la Provincia anunció 20 viviendas Córdoba Hogar, gas natural y adoquinado",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "El Monterizo",
-      "url": "https://elmonterizo.com/llaryora-en-marcos-juarez-la-cifra-que-anuncio-para-el-ipea-209-y-el-detalle-que-lo-dejo-conforme"
-    },
-    {
-      "fecha": "2026-12-11",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "El riesgo país subió a 932 puntos y el dólar mayorista se mantuvo en $1.629",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/11/el-riesgo-pais-anota-una-leve-suba-y-el-dolar-opera-calmo-a-la-espera-de-una-licitacion-clave/"
-    },
-    {
-      "fecha": "2026-12-11",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "El Tesoro renovó el 91,28% de los vencimientos en la última licitación del año",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/economia/el-gobierno-renovo-el-91-de-los-vencimientos-y-adjudico-1359-billones-en-la-licitacion-anjuo8A0XKoE"
-    },
-    {
-      "fecha": "2026-12-10",
-      "categoria": "Materiales",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Índice Construya: las ventas de insumos subieron 12,4% interanual en noviembre y cortaron cinco meses de caída",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "El Diario",
-      "url": "https://www.eldiario.com.ar/2026/12/10/materiales-de-construccion-el-repunte-de-noviembre-corto-cinco-meses-de-caida/"
-    },
-    {
-      "fecha": "2026-12-10",
-      "categoria": "Normativa",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Córdoba: el Concejo aprobó el nuevo Código de Habilitaciones, que unifica ocho ordenanzas y acelera trámites comerciales",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/hoy-cordoba/concejo-deliberante-aprobo-nuevo-codigo-de-habilitaciones-que-cambia-comercios/"
-    },
-    {
-      "fecha": "2026-12-10",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "ANSES adjudicó $250.000 millones a 12 bancos para hipotecarios, con ofertas por $357.000 millones",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Ámbito",
-      "url": "https://www.ambito.com/negocios/el-gobierno-volvio-inyectar-fondos-creditos-hipotecarios-que-bancos-reciben-el-dinero-y-que-tasas-ofrecen-n6354608"
-    },
-    {
-      "fecha": "2026-12-10",
-      "categoria": "Política",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "Senado: firmó el dictamen del Presupuesto 2027 con $9,3 billones para universidades",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "iProfesional",
-      "url": "https://www.iprofesional.com/politica/471729-el-presupuesto-logro-dictamen-con-un-preacuerdo-gobierno-universidades-cuando-se-vota"
-    },
-    {
-      "fecha": "2026-12-10",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "La inflación porteña de noviembre fue de 1,6% y 31,5% interanual",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Infobrisas",
-      "url": "https://www.infobrisas.com/noticias/2026/12/10/117693-la-inflacion-de-noviembre-en-la-ciudad-de-buenos-aires-fue-del-1_6por_ciento"
+      "fuente": "Cadena 3",
+      "url": "https://www.cadena3.com/noticia/buen-dia-argentina/la-uocra-advierte-que-la-construccion-privada-no-repunta-en-cordoba-y-preocupa-el-2027_621439"
     }
   ]
 }
