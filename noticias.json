@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-15",
   "noticias": [
     {
       "fecha": "2026-12-14",
@@ -10,6 +10,26 @@
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "Infobae",
       "url": "https://www.infobae.com/economia/2026/12/14/ansiedad-financiera-los-dolares-que-llegan-esta-semana-para-afrontar-los-vencimientos-de-enero/"
+    },
+    {
+      "fecha": "2026-12-14",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "El riesgo país cerró en 971 puntos y el BCRA no compró dólares por tercera rueda",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/14/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/"
+    },
+    {
+      "fecha": "2026-12-14",
+      "categoria": "Normativa",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Promulgan la ley de Propiedad Privada con desalojos más rápidos",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/14/cambios-en-los-desalojos-que-tienen-que-saber-propietarios-e-inquilinos-sobre-la-nueva-ley-de-la-propiedad-privada/"
     },
     {
       "fecha": "2026-12-14",
@@ -42,6 +62,66 @@
       "url": "https://www.infobae.com/economia/2026/12/14/aunque-creen-que-cedio-el-riesgo-politico-interno-las-predicciones-de-las-consultoras-no-van-mas-alla-de-octubre/"
     },
     {
+      "fecha": "2026-12-14",
+      "categoria": "Normativa",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Semana en el Congreso: incentivo a inversiones el martes y Presupuesto el jueves en el Senado",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-pone-en-juego-sus-proyectos-prioritarios-en-una-maraton-de-sesiones-en-el-congreso-nid14122026/"
+    },
+    {
+      "fecha": "2026-12-14",
+      "categoria": "Laboral",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Sitraic Córdoba no ve obras nuevas a corto plazo y advierte por el empleo",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Radio Villa María",
+      "url": "https://radiovillamaria.com.ar/nota-189954/sitraic-advierte-que-la-crisis-de-la-construccion-golpea-el-empleo-y-la-economia-familiar"
+    },
+    {
+      "fecha": "2026-12-14",
+      "categoria": "Córdoba",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Córdoba: el plan de obras 2027 prevé más de $1,44 billones en unas 530 obras",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Legislatura de Córdoba",
+      "url": "https://legislaturacba.gob.ar/presupuesto-2027-el-ministro-fabian-lopez-expuso-el-plan-de-obras-e-infraestructura-en-la-legislatura/"
+    },
+    {
+      "fecha": "2026-12-14",
+      "categoria": "Córdoba",
+      "impacto": "bajo",
+      "efecto": "positivo",
+      "titulo": "Córdoba: bono de $100.000 a jubilados provinciales y mínima de $1 millón desde enero",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "El Doce",
+      "url": "https://eldoce.tv/politica/2026/12/14/llaryora-adelanto-el-aguinaldo-anuncio-un-bono-y-elevo-la-jubilacion-minima-a-1-millon/"
+    },
+    {
+      "fecha": "2026-12-14",
+      "categoria": "Córdoba",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Córdoba adelanta al miércoles 16 el aguinaldo de los empleados provinciales",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Cadena 3",
+      "url": "https://www.cadena3.com/noticia/sociedad/cordoba-adelantara-el-pago-del-aguinaldo-a-los-estatales-para-impulsar-el-consumo-de-fin-de-ano_621766"
+    },
+    {
+      "fecha": "2026-12-14",
+      "categoria": "Social y cultural",
+      "impacto": "bajo",
+      "efecto": "negativo",
+      "titulo": "Pagar deudas, el primer destino previsto para el aguinaldo",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/14/en-que-gastaran-los-argentinos-el-aguinaldo-pagar-deudas-quedo-por-encima-de-las-vacaciones/"
+    },
+    {
       "fecha": "2026-12-13",
       "categoria": "Economía",
       "impacto": "medio",
@@ -70,86 +150,6 @@
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "Infobae",
       "url": "https://www.infobae.com/sociedad/2026/12/13/granizo-calles-convertidas-en-rios-y-fuertes-vientos-asi-fue-el-paso-del-temporal-en-cordoba/"
-    },
-    {
-      "fecha": "2026-12-13",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Estiman que la actividad volvió a crecer en el último trimestre",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/13/el-gobierno-cierra-el-ano-con-mejor-animo-inflacion-en-baja-rebote-de-actividad-avances-legislativos-y-mejora-de-la-imagen/"
-    },
-    {
-      "fecha": "2026-12-12",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "El riesgo país cerró la semana en 940 puntos y el mayorista tocó $1.629",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/12/semana-financiera-el-riesgo-pais-se-consolido-por-encima-de-los-900-puntos-y-el-dolar-alcanzo-un-nuevo-maximo/"
-    },
-    {
-      "fecha": "2026-12-12",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Redrado advierte que la construcción quedaría rezagada en 2027",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "El Cronista",
-      "url": "https://www.cronista.com/economia-politica/martin-redrado-advirtio-sobre-los-dos-riesgos-que-enfrenta-la-economia-de-milei-no-hay-que-volver/"
-    },
-    {
-      "fecha": "2026-12-12",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "Proyección 2027: inflación de 24% y dólar oficial con pico de $2.105 en octubre",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Ámbito",
-      "url": "https://ambito.com/economia/las-proyecciones-los-expertos-el-2027-blindar-inversiones-el-ano-electoral-n6355282"
-    },
-    {
-      "fecha": "2026-12-12",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "El mercado recorta el crecimiento esperado: 0,6% en 2026 y 1,7% en 2027",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/12/recesion-pasajera-o-estancamiento-como-terminara-la-actividad-economica-este-ano-y-los-factores-que-condicionan-el-2027/"
-    },
-    {
-      "fecha": "2026-12-12",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "Hipotecarios: cuánto hay que ganar para acceder en diciembre",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "iProfesional",
-      "url": "https://www.iprofesional.com/realestate/471330-ingresos-minimos-para-poder-sacar-credito-hipotecario-en-diciembre-2026"
-    },
-    {
-      "fecha": "2026-12-12",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "El dólar mayorista sube 12% en el año, menos de la mitad que la inflación",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "MDZ",
-      "url": "https://www.mdzol.com/economia/2026/12/12/dolar-inflacion-y-elecciones-las-senales-que-observa-el-mercado-para-2027-2001733.html"
-    },
-    {
-      "fecha": "2026-12-12",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Córdoba: UOCRA advierte que la construcción privada no repunta y mira con preocupación 2027",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Cadena 3",
-      "url": "https://www.cadena3.com/noticia/buen-dia-argentina/la-uocra-advierte-que-la-construccion-privada-no-repunta-en-cordoba-y-preocupa-el-2027_621439"
     }
   ]
 }
