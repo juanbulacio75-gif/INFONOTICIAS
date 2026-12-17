@@ -1,6 +1,16 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "noticias": [
+    {
+      "fecha": "2026-12-17",
+      "categoria": "Política",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El Senado trata cambios al Presupuesto 2027, que volvería a Diputados",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/17/el-senado-sesiona-para-modificar-el-presupuesto-2027-y-el-super-rigi-que-regresaran-a-diputados/"
+    },
     {
       "fecha": "2026-12-16",
       "categoria": "Laboral",
@@ -10,6 +20,56 @@
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "iProfesional",
       "url": "https://www.iprofesional.com/impuestos/472270-uocra-nuevo-aumento-de-sueldo-para-diciembre-enero-y-febrero"
+    },
+    {
+      "fecha": "2026-12-16",
+      "categoria": "Economía",
+      "impacto": "alto",
+      "efecto": "positivo",
+      "titulo": "EE.UU. renovó el swap por US$20.000 millones y el riesgo país abrió en 902 puntos",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Canal 26",
+      "url": "https://www.canal26.com/economia/2026/12/16/el-riesgo-pais-cayo-a-902-puntos-tras-el-respaldo-financiero-de-estados-unidos-y-la-aprobacion-de-un-nuevo-desembolso-del-fmi/"
+    },
+    {
+      "fecha": "2026-12-16",
+      "categoria": "Economía",
+      "impacto": "alto",
+      "efecto": "negativo",
+      "titulo": "El PBI cayó 1,6% en el tercer trimestre y la inversión 11,3% interanual",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Diario Río Negro",
+      "url": "https://www.rionegro.com.ar/economia/el-indec-ratifico-la-recesion-tecnica-empeoro-un-dato-clave-y-confirmo-que-el-pbi-cayo-en-el-tercer-trimestre-de-2026-4839483/"
+    },
+    {
+      "fecha": "2026-12-16",
+      "categoria": "Córdoba",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "El nuevo Orfeo de Córdoba: shopping y centro médico con más de US$32 millones",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Canal C",
+      "url": "https://canalc.com.ar/asi-sera-el-nuevo-orfeo-de-cordoba-un-shopping-de-tres-pisos-800-cocheras-y-una-inversion-millonaria/"
+    },
+    {
+      "fecha": "2026-12-16",
+      "categoria": "Materiales",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Construir en CABA se complica: el costo en dólares subió 11,5% y los precios no se mueven",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Ámbito",
+      "url": "https://www.ambito.com/real-estate/terrenos-caros-y-departamentos-que-no-suben-precio-la-ecuacion-que-complica-la-construccion-caba-n6356512"
+    },
+    {
+      "fecha": "2026-12-16",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "El BCRA compró US$175 millones y el mayorista bajó a $1.618",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "El Cronista",
+      "url": "https://cronista.com/finanzas-mercados/el-bcra-compro-cifra-mas-alta-de-dolares-en-dos-meses-y-ya-acumula-us-17000-millones-en-2026"
     },
     {
       "fecha": "2026-12-15",
@@ -23,13 +83,13 @@
     },
     {
       "fecha": "2026-12-15",
-      "categoria": "Córdoba",
+      "categoria": "Política",
       "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "Córdoba: inflación de 1,5% en noviembre, empujada por tarifas",
+      "efecto": "positivo",
+      "titulo": "Diputados dictaminó el régimen de incentivo a inversiones desde US$12 millones",
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Página12",
-      "url": "https://www.pagina12.com.ar/2026/12/15/la-inflacion-de-cordoba-fue-del-15-en-noviembre-pero-las-tarifas-de-servicios-golpearon-fuerte-a-los-hogares/"
+      "fuente": "Parlamentario",
+      "url": "https://www.parlamentario.com/2026/12/15/con-criticas-de-la-oposicion-obtuvo-dictamen-el-proyecto-de-regimen-de-incentivo-para-inversiones-relevantes/"
     },
     {
       "fecha": "2026-12-15",
@@ -43,13 +103,43 @@
     },
     {
       "fecha": "2026-12-15",
-      "categoria": "Política",
+      "categoria": "Economía",
       "impacto": "medio",
       "efecto": "positivo",
-      "titulo": "Diputados dictaminó el régimen de incentivo a inversiones desde US$12 millones",
+      "titulo": "El FMI aprobó la tercera revisión y libera US$900 millones",
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Parlamentario",
-      "url": "https://www.parlamentario.com/2026/12/15/con-criticas-de-la-oposicion-obtuvo-dictamen-el-proyecto-de-regimen-de-incentivo-para-inversiones-relevantes/"
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/15/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-los-usd-900-millones-pendientes/"
+    },
+    {
+      "fecha": "2026-12-15",
+      "categoria": "Córdoba",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Córdoba: inflación de 1,5% en noviembre, empujada por tarifas",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Página12",
+      "url": "https://www.pagina12.com.ar/2026/12/15/la-inflacion-de-cordoba-fue-del-15-en-noviembre-pero-las-tarifas-de-servicios-golpearon-fuerte-a-los-hogares/"
+    },
+    {
+      "fecha": "2026-12-15",
+      "categoria": "Córdoba",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Grupo Veneto invertirá US$66 millones en unos 260 departamentos en Córdoba",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "La Voz",
+      "url": "https://www.lavoz.com.ar/negocios/carlos-paz-cordoba-grupo-veneto-invertira-us-66-millones-sumar-260-departamentos_0_R9IOLOeKB0.html"
+    },
+    {
+      "fecha": "2026-12-15",
+      "categoria": "Córdoba",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Almaceneros de Córdoba: ventas minoristas 8,5% abajo y 334 comercios cerrados",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Radio Villa María",
+      "url": "https://radiovillamaria.com.ar/nota-189973/el-centro-de-almaceneros-valoro-el-adelantamiento-del-aguinaldo-pero-advierte-por-el-consumo"
     },
     {
       "fecha": "2026-12-14",
@@ -60,96 +150,6 @@
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "Infobae",
       "url": "https://www.infobae.com/economia/2026/12/14/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/"
-    },
-    {
-      "fecha": "2026-12-14",
-      "categoria": "Normativa",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Promulgan la ley de Propiedad Privada con desalojos más rápidos",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/14/cambios-en-los-desalojos-que-tienen-que-saber-propietarios-e-inquilinos-sobre-la-nueva-ley-de-la-propiedad-privada/"
-    },
-    {
-      "fecha": "2026-12-14",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Para diciembre proyectan una inflación de entre 1,6% y 1,9%",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/14/inflacion-de-noviembre-el-dato-que-se-conocera-esta-semana-y-que-se-proyecta-para-diciembre/"
-    },
-    {
-      "fecha": "2026-12-14",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Consultoras ven mejor actividad, pero la construcción todavía no repunta",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/14/aunque-creen-que-cedio-el-riesgo-politico-interno-las-predicciones-de-las-consultoras-no-van-mas-alla-de-octubre/"
-    },
-    {
-      "fecha": "2026-12-14",
-      "categoria": "Laboral",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Sitraic Córdoba no ve obras nuevas a corto plazo y advierte por el empleo",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Radio Villa María",
-      "url": "https://radiovillamaria.com.ar/nota-189954/sitraic-advierte-que-la-crisis-de-la-construccion-golpea-el-empleo-y-la-economia-familiar"
-    },
-    {
-      "fecha": "2026-12-14",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "Córdoba: el plan de obras 2027 prevé más de $1,44 billones en unas 530 obras",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Legislatura de Córdoba",
-      "url": "https://legislaturacba.gob.ar/presupuesto-2027-el-ministro-fabian-lopez-expuso-el-plan-de-obras-e-infraestructura-en-la-legislatura/"
-    },
-    {
-      "fecha": "2026-12-14",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Córdoba adelanta al miércoles 16 el aguinaldo de los empleados provinciales",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Cadena 3",
-      "url": "https://www.cadena3.com/noticia/sociedad/cordoba-adelantara-el-pago-del-aguinaldo-a-los-estatales-para-impulsar-el-consumo-de-fin-de-ano_621766"
-    },
-    {
-      "fecha": "2026-12-14",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "El Tesoro busca dólares para pagar US$4.400 millones en enero",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/14/ansiedad-financiera-los-dolares-que-llegan-esta-semana-para-afrontar-los-vencimientos-de-enero/"
-    },
-    {
-      "fecha": "2026-12-14",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "Dólar: la semana arranca con el oficial BNA a $1.655 y el blue a $1.680",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "El Cronista",
-      "url": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-lunes-14-de-diciembre-con-el-mep-y-el-ccl/"
-    },
-    {
-      "fecha": "2026-12-14",
-      "categoria": "Normativa",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "Semana en el Congreso: incentivo a inversiones el martes y Presupuesto el jueves en el Senado",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-pone-en-juego-sus-proyectos-prioritarios-en-una-maraton-de-sesiones-en-el-congreso-nid14122026/"
     }
   ]
 }
