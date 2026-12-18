@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "noticias": [
+    {
+      "fecha": "2026-12-17",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Los precios mayoristas no variaron en noviembre",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Noticias NQN",
+      "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/17/365149-la-inflacion-mayorista-fue-del-0por_ciento-en-noviembre-segun-el-indec"
+    },
+    {
+      "fecha": "2026-12-17",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Las reservas del BCRA llegaron a US$51.574 millones",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "iProfesional",
+      "url": "https://www.iprofesional.com/finanzas/472558-reservas-banco-central-record-7-anos-calma-mercado-diciembre-2026"
+    },
+    {
+      "fecha": "2026-12-17",
+      "categoria": "Laboral",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "FMI: el empleo registrado cayó 3,5% y la informalidad llegó al 45%",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Prensa Mercosur",
+      "url": "https://prensamercosur.org/2026/12/17/argentina-argentina-el-fmi-alerta-que-los-sectores-de-mayor-crecimiento-no-generan-empleo-y-que-la-informalidad-avanza/"
+    },
+    {
+      "fecha": "2026-12-17",
+      "categoria": "Economía",
+      "impacto": "alto",
+      "efecto": "negativo",
+      "titulo": "El costo de la construcción subió 2,1% en noviembre",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Ámbito",
+      "url": "https://www.ambito.com/economia/el-costo-la-construccion-subio-21-noviembre-un-salto-los-gastos-generales-n6357088"
+    },
     {
       "fecha": "2026-12-17",
       "categoria": "Política",
@@ -10,6 +50,46 @@
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "Infobae",
       "url": "https://www.infobae.com/politica/2026/12/17/el-senado-sesiona-para-modificar-el-presupuesto-2027-y-el-super-rigi-que-regresaran-a-diputados/"
+    },
+    {
+      "fecha": "2026-12-17",
+      "categoria": "Política",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El Senado aprobó el Presupuesto 2027 con cambios y vuelve a Diputados",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Moncloa",
+      "url": "https://www.moncloa.com/2026/12/18/presupuesto-2027-argentina-super-rigi-3489101"
+    },
+    {
+      "fecha": "2026-12-17",
+      "categoria": "Normativa",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El Senado aprobó con cambios el Súper RIGI y sancionó la Ley Hojarasca",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/politica/super-rigi-el-senado-lo-aprobo-con-algunos-cambios-y-volvera-a-diputados-aDycV9J9AmFR"
+    },
+    {
+      "fecha": "2026-12-17",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El FMI pide vigilar el tipo de cambio y reforzar las reservas",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Rosario3",
+      "url": "https://rosario3.com/ecos365/noticias/claves-del-dia-el-fmi-alerta-por-el-dolar-las-fabricas-se-vuelven-importadoras-y-mindlin-consigue-us1.585-millones-20261217-0001.html"
+    },
+    {
+      "fecha": "2026-12-17",
+      "categoria": "Social y cultural",
+      "impacto": "bajo",
+      "efecto": "positivo",
+      "titulo": "Crece el interés joven por oficios de la construcción, incluido steel frame",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "0223 (vía Examedia)",
+      "url": "https://www.examedia.com.ar/portada/post/88446534"
     },
     {
       "fecha": "2026-12-16",
@@ -23,23 +103,33 @@
     },
     {
       "fecha": "2026-12-16",
-      "categoria": "Economía",
-      "impacto": "alto",
+      "categoria": "Córdoba",
+      "impacto": "bajo",
       "efecto": "positivo",
-      "titulo": "EE.UU. renovó el swap por US$20.000 millones y el riesgo país abrió en 902 puntos",
+      "titulo": "La Provincia anunció obras y créditos en tres localidades de Punilla",
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Canal 26",
-      "url": "https://www.canal26.com/economia/2026/12/16/el-riesgo-pais-cayo-a-902-puntos-tras-el-respaldo-financiero-de-estados-unidos-y-la-aprobacion-de-un-nuevo-desembolso-del-fmi/"
+      "fuente": "El Monterizo",
+      "url": "https://elmonterizo.com/punilla-llaryora-anuncio-obras-en-tres-localidades-y-una-cifra-millonaria-para-el-gas"
+    },
+    {
+      "fecha": "2026-12-16",
+      "categoria": "Normativa",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "La Legislatura de Córdoba convirtió diez comunas en municipios",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/cordoba/la-legislatura-convirtio-en-municipios-a-diez-comunas-del-interior-cordobes"
     },
     {
       "fecha": "2026-12-16",
       "categoria": "Economía",
-      "impacto": "alto",
-      "efecto": "negativo",
-      "titulo": "El PBI cayó 1,6% en el tercer trimestre y la inversión 11,3% interanual",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "El riesgo país cerró en 877 puntos, el nivel más bajo en un mes",
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Diario Río Negro",
-      "url": "https://www.rionegro.com.ar/economia/el-indec-ratifico-la-recesion-tecnica-empeoro-un-dato-clave-y-confirmo-que-el-pbi-cayo-en-el-tercer-trimestre-de-2026-4839483/"
+      "fuente": "DolarHoy",
+      "url": "https://dolarhoy.com/herramientas-de-inversion/el-riesgo-pais-cerro-en-877-puntos-su-menor-nivel-en-un-mes-y-el-bcra-compro-us-175-millones-2026121711470"
     },
     {
       "fecha": "2026-12-16",
@@ -53,103 +143,13 @@
     },
     {
       "fecha": "2026-12-16",
-      "categoria": "Materiales",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Construir en CABA se complica: el costo en dólares subió 11,5% y los precios no se mueven",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Ámbito",
-      "url": "https://www.ambito.com/real-estate/terrenos-caros-y-departamentos-que-no-suben-precio-la-ecuacion-que-complica-la-construccion-caba-n6356512"
-    },
-    {
-      "fecha": "2026-12-16",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "El BCRA compró US$175 millones y el mayorista bajó a $1.618",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "El Cronista",
-      "url": "https://cronista.com/finanzas-mercados/el-bcra-compro-cifra-mas-alta-de-dolares-en-dos-meses-y-ya-acumula-us-17000-millones-en-2026"
-    },
-    {
-      "fecha": "2026-12-15",
       "categoria": "Economía",
       "impacto": "alto",
-      "efecto": "positivo",
-      "titulo": "La inflación de noviembre fue de 1,5%, la más baja del año",
+      "efecto": "negativo",
+      "titulo": "El PBI cayó 1,6% en el tercer trimestre y la inversión 11,3% interanual",
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "Diario Río Negro",
-      "url": "https://www.rionegro.com.ar/economia/la-inflacion-bajo-al-15-en-noviembre-2026-segun-el-indec-cuales-fueron-los-principales-aumentos-4838001/"
-    },
-    {
-      "fecha": "2026-12-15",
-      "categoria": "Política",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Diputados dictaminó el régimen de incentivo a inversiones desde US$12 millones",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Parlamentario",
-      "url": "https://www.parlamentario.com/2026/12/15/con-criticas-de-la-oposicion-obtuvo-dictamen-el-proyecto-de-regimen-de-incentivo-para-inversiones-relevantes/"
-    },
-    {
-      "fecha": "2026-12-15",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "El riesgo país bajó a 947 puntos y el BCRA volvió a comprar dólares",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/15/el-riesgo-pais-cayo-tras-el-encuentro-entre-caputo-con-bessent-y-las-acciones-argentinas-subieron-hasta-7-en-wall-street/"
-    },
-    {
-      "fecha": "2026-12-15",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "El FMI aprobó la tercera revisión y libera US$900 millones",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/15/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argentina-y-girara-los-usd-900-millones-pendientes/"
-    },
-    {
-      "fecha": "2026-12-15",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "Córdoba: inflación de 1,5% en noviembre, empujada por tarifas",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Página12",
-      "url": "https://www.pagina12.com.ar/2026/12/15/la-inflacion-de-cordoba-fue-del-15-en-noviembre-pero-las-tarifas-de-servicios-golpearon-fuerte-a-los-hogares/"
-    },
-    {
-      "fecha": "2026-12-15",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Grupo Veneto invertirá US$66 millones en unos 260 departamentos en Córdoba",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "La Voz",
-      "url": "https://www.lavoz.com.ar/negocios/carlos-paz-cordoba-grupo-veneto-invertira-us-66-millones-sumar-260-departamentos_0_R9IOLOeKB0.html"
-    },
-    {
-      "fecha": "2026-12-15",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Almaceneros de Córdoba: ventas minoristas 8,5% abajo y 334 comercios cerrados",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Radio Villa María",
-      "url": "https://radiovillamaria.com.ar/nota-189973/el-centro-de-almaceneros-valoro-el-adelantamiento-del-aguinaldo-pero-advierte-por-el-consumo"
-    },
-    {
-      "fecha": "2026-12-14",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "El riesgo país cerró en 971 puntos y el BCRA no compró dólares por tercera rueda",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/14/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/"
+      "url": "https://www.rionegro.com.ar/economia/el-indec-ratifico-la-recesion-tecnica-empeoro-un-dato-clave-y-confirmo-que-el-pbi-cayo-en-el-tercer-trimestre-de-2026-4839483/"
     }
   ]
 }
