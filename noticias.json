@@ -1,6 +1,16 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "noticias": [
+    {
+      "fecha": "2026-12-21",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "La actividad cayó 1,8% interanual en octubre, la peor baja del año",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Noticias NQN",
+      "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/21/365659-la-actividad-economica-cayo-1_8por_ciento-interanual-en-octubre-segun-el-indec"
+    },
     {
       "fecha": "2026-12-21",
       "categoria": "Economía",
@@ -10,6 +20,56 @@
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "INDEC",
       "url": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_2sem2026.pdf"
+    },
+    {
+      "fecha": "2026-12-21",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "El BCRA confirmó la activación del swap con China para el pago de enero",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Noticias 24 (agencia NA)",
+      "url": "https://www.noticias24.com.ar/2026/12/21/el-riesgo-pais-abre-en-baja-tras-el-anuncio-del-banco-central/"
+    },
+    {
+      "fecha": "2026-12-21",
+      "categoria": "Normativa",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Asueto nacional el 24 y 31: se corren vencimientos de ARCA",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "iProfesional",
+      "url": "https://www.iprofesional.com/impuestos/472830-arca-como-cambian-vencimientos-y-plazos-respuesta-fiestas"
+    },
+    {
+      "fecha": "2026-12-20",
+      "categoria": "Social y cultural",
+      "impacto": "bajo",
+      "efecto": "positivo",
+      "titulo": "Mini casa modular de dos pisos con steel framing se entrega en 60 a 90 días",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "iProfesional",
+      "url": "https://iprofesional.com/realestate/472676-como-es-la-mini-casa-de-dos-pisos-que-se-entrega-en-menos-de-90-dias"
+    },
+    {
+      "fecha": "2026-12-20",
+      "categoria": "Social y cultural",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Constructores de Rosario analizan un bono para canjear viviendas usadas por nuevas",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Ecos365 (Rosario3)",
+      "url": "https://www.rosario3.com/ecos365/noticias/la-cancha-de-2027-ya-esta-marcada-un-bono-para-construir-el-swap-de-ee.uu.-y-los-negocios-que-se-mueven-en-rosario-20261220-0001.html"
+    },
+    {
+      "fecha": "2026-12-19",
+      "categoria": "Laboral",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Las constructoras prevén más recortes que contrataciones por primera vez desde febrero",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Aire de Santa Fe (vía Examedia)",
+      "url": "https://www.examedia.com.ar/portada/post/88461625"
     },
     {
       "fecha": "2026-12-19",
@@ -33,6 +93,16 @@
     },
     {
       "fecha": "2026-12-18",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "positivo",
+      "titulo": "Los alimentos bajaron en la tercera semana de diciembre según LCG",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "El Argentino",
+      "url": "https://elargentino.com.ar/economia/18/12/2026/alimentos-a-la-baja-diciembre-apunta-a-una-inflacion-cercana-a-noviembre/"
+    },
+    {
+      "fecha": "2026-12-18",
       "categoria": "Política",
       "impacto": "bajo",
       "efecto": "neutro",
@@ -40,26 +110,6 @@
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "El Tribuno de Jujuy",
       "url": "https://eltribunodejujuy.com/informacion-general/2026-12-18-0-0-0-la-construccion-propuso-una-agenda-de-trabajo-para-2027"
-    },
-    {
-      "fecha": "2026-12-18",
-      "categoria": "Política",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "Diputados convoca para el 22 a tratar el Presupuesto 2027 y el Súper RIGI",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Parlamentario",
-      "url": "https://www.parlamentario.com/2026/12/18/con-los-cambios-en-el-presupuesto-y-el-super-rigi-diputados-va-al-recinto-por-ultima-vez-en-el-ano/"
-    },
-    {
-      "fecha": "2026-12-18",
-      "categoria": "Córdoba",
-      "impacto": "alto",
-      "efecto": "negativo",
-      "titulo": "Desocupación del 10,9% en el Gran Córdoba, la segunda más alta del país",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "ElDoce",
-      "url": "https://eldoce.tv/politica/2026/12/18/la-desocupacion-subio-al-83-en-argentina-y-en-el-gran-cordoba-escalo-al-109/"
     },
     {
       "fecha": "2026-12-18",
@@ -83,73 +133,23 @@
     },
     {
       "fecha": "2026-12-18",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "positivo",
-      "titulo": "Los alimentos bajaron en la tercera semana de diciembre según LCG",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "El Argentino",
-      "url": "https://elargentino.com.ar/economia/18/12/2026/alimentos-a-la-baja-diciembre-apunta-a-una-inflacion-cercana-a-noviembre/"
-    },
-    {
-      "fecha": "2026-12-17",
-      "categoria": "Normativa",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "El Senado aprobó con cambios el Súper RIGI y sancionó la Ley Hojarasca",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/politica/super-rigi-el-senado-lo-aprobo-con-algunos-cambios-y-volvera-a-diputados-aDycV9J9AmFR"
-    },
-    {
-      "fecha": "2026-12-17",
       "categoria": "Política",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "El Senado trata cambios al Presupuesto 2027, que volvería a Diputados",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/17/el-senado-sesiona-para-modificar-el-presupuesto-2027-y-el-super-rigi-que-regresaran-a-diputados/"
-    },
-    {
-      "fecha": "2026-12-17",
-      "categoria": "Política",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "El Senado aprobó el Presupuesto 2027 con cambios y vuelve a Diputados",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Moncloa",
-      "url": "https://www.moncloa.com/2026/12/18/presupuesto-2027-argentina-super-rigi-3489101"
-    },
-    {
-      "fecha": "2026-12-17",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Las reservas del BCRA llegaron a US$51.574 millones",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "iProfesional",
-      "url": "https://www.iprofesional.com/finanzas/472558-reservas-banco-central-record-7-anos-calma-mercado-diciembre-2026"
-    },
-    {
-      "fecha": "2026-12-17",
-      "categoria": "Social y cultural",
       "impacto": "bajo",
-      "efecto": "positivo",
-      "titulo": "Crece el interés joven por oficios de la construcción, incluido steel frame",
+      "efecto": "neutro",
+      "titulo": "Diputados convoca para el 22 a tratar el Presupuesto 2027 y el Súper RIGI",
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "0223 (vía Examedia)",
-      "url": "https://www.examedia.com.ar/portada/post/88446534"
+      "fuente": "Parlamentario",
+      "url": "https://www.parlamentario.com/2026/12/18/con-los-cambios-en-el-presupuesto-y-el-super-rigi-diputados-va-al-recinto-por-ultima-vez-en-el-ano/"
     },
     {
-      "fecha": "2026-12-17",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "Los precios mayoristas no variaron en noviembre",
+      "fecha": "2026-12-18",
+      "categoria": "Córdoba",
+      "impacto": "alto",
+      "efecto": "negativo",
+      "titulo": "Desocupación del 10,9% en el Gran Córdoba, la segunda más alta del país",
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Noticias NQN",
-      "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/17/365149-la-inflacion-mayorista-fue-del-0por_ciento-en-noviembre-segun-el-indec"
+      "fuente": "ElDoce",
+      "url": "https://eldoce.tv/politica/2026/12/18/la-desocupacion-subio-al-83-en-argentina-y-en-el-gran-cordoba-escalo-al-109/"
     }
   ]
 }
