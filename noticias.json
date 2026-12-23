@@ -1,6 +1,76 @@
 {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "noticias": [
+    {
+      "fecha": "2026-12-23",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Dólar estable: oficial en $1.655 y mayorista en $1.628, con el BCRA comprando menos",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Ámbito",
+      "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-miercoles-23-diciembre-n6358916"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Política",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Diputados sancionó el Presupuesto 2027 con 144 votos a favor",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/politica/diputados-sanciono-el-presupuesto-2027-y-el-super-rigi-tras-aceptar-los-cambios-del-senado-20261222-0049.html"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Normativa",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El Súper RIGI es ley: inversiones desde US$1.000 millones con compre argentino de 20%",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/diputados-convirtio-en-ley-el-presupuesto-2027-y-el-super-rigi/"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Política",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Milei, en cadena nacional: 2027 \"debería ser un año de crecimiento\" y sin anuncios nuevos",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Ámbito",
+      "url": "https://www.ambito.com/politica/javier-milei-grabo-la-cadena-nacional-situacion-economica-y-shock-externo-los-ejes-del-mensaje-n6358854"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Política",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El Presupuesto 2027 proyecta 4% de crecimiento, 18% de inflación y dólar a $1.847,60",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "DolarHoy",
+      "url": "https://dolarhoy.com/economia/presupuesto-2027-diputados-sesiona-desde-las-14-para-convertirlo-en-ley-con-un-dolar-de-1-847-20261222111800"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "El riesgo país abrió el martes en 792 puntos y el dólar oficial sigue en $1.655",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "DolarHoy / Diario Río Negro",
+      "url": "https://dolarhoy.com/dolar/dolar-hoy-el-blue-sigue-en-1-705-y-el-riesgo-pais-quedo-debajo-de-los-800-puntos-20261222102400"
+    },
+    {
+      "fecha": "2026-12-21",
+      "categoria": "Córdoba",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Córdoba lanza beneficios de verano y mantiene el BEG: cuotas sin interés con la Tarjeta Cordobesa",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/nuevos-anuncios-de-llaryora-beneficios-para-vacaciones-en-cordoba-y-la-continuidad-del-beg-sin-costo-fiscal/"
+    },
     {
       "fecha": "2026-12-21",
       "categoria": "Economía",
@@ -13,13 +83,23 @@
     },
     {
       "fecha": "2026-12-21",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "El INDEC publica hoy la actividad económica de octubre",
+      "categoria": "Social y cultural",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Construcción en seco: el m² cuesta casi lo mismo que el tradicional pero ahorra hasta cuatro meses",
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "INDEC",
-      "url": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_2sem2026.pdf"
+      "fuente": "Clarín (vía Head Topics)",
+      "url": "https://ar.headtopics.com/news/steel-framing-gana-terreno-en-argentina-con-ventaja-de-4-90922975"
+    },
+    {
+      "fecha": "2026-12-21",
+      "categoria": "Normativa",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Asueto nacional el 24 y 31: se corren vencimientos de ARCA",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "iProfesional",
+      "url": "https://www.iprofesional.com/impuestos/472830-arca-como-cambian-vencimientos-y-plazos-respuesta-fiestas"
     },
     {
       "fecha": "2026-12-21",
@@ -33,13 +113,13 @@
     },
     {
       "fecha": "2026-12-21",
-      "categoria": "Normativa",
-      "impacto": "medio",
+      "categoria": "Economía",
+      "impacto": "bajo",
       "efecto": "neutro",
-      "titulo": "Asueto nacional el 24 y 31: se corren vencimientos de ARCA",
+      "titulo": "El INDEC publica hoy la actividad económica de octubre",
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "iProfesional",
-      "url": "https://www.iprofesional.com/impuestos/472830-arca-como-cambian-vencimientos-y-plazos-respuesta-fiestas"
+      "fuente": "INDEC",
+      "url": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_2sem2026.pdf"
     },
     {
       "fecha": "2026-12-20",
@@ -63,16 +143,6 @@
     },
     {
       "fecha": "2026-12-19",
-      "categoria": "Laboral",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Las constructoras prevén más recortes que contrataciones por primera vez desde febrero",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Aire de Santa Fe (vía Examedia)",
-      "url": "https://www.examedia.com.ar/portada/post/88461625"
-    },
-    {
-      "fecha": "2026-12-19",
       "categoria": "Economía",
       "impacto": "medio",
       "efecto": "positivo",
@@ -80,76 +150,6 @@
       "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
       "fuente": "El Argentino / Diario Neuquino",
       "url": "https://elargentino.com.ar/economia/19/12/2026/el-dolar-cerro-a-1-650-y-el-mayorista-logro-su-primera-baja-semanal-del-mes/"
-    },
-    {
-      "fecha": "2026-12-19",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "Córdoba: las escrituras cayeron 3,6% en octubre y el crédito pesa menos en las ventas",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Cadena 3",
-      "url": "https://www.cadena3.com/noticia/buen-dia-argentina/las-escrituras-cayeron-un-36-en-cordoba-y-el-sector-apuesta-a-los-creditos-hipotecarios_623223"
-    },
-    {
-      "fecha": "2026-12-18",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "positivo",
-      "titulo": "Los alimentos bajaron en la tercera semana de diciembre según LCG",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "El Argentino",
-      "url": "https://elargentino.com.ar/economia/18/12/2026/alimentos-a-la-baja-diciembre-apunta-a-una-inflacion-cercana-a-noviembre/"
-    },
-    {
-      "fecha": "2026-12-18",
-      "categoria": "Política",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "Las cámaras de la construcción de Jujuy arman con la Legislatura una agenda de financiamiento para 2027",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "El Tribuno de Jujuy",
-      "url": "https://eltribunodejujuy.com/informacion-general/2026-12-18-0-0-0-la-construccion-propuso-una-agenda-de-trabajo-para-2027"
-    },
-    {
-      "fecha": "2026-12-18",
-      "categoria": "Córdoba",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "El costo de construir en Córdoba subió 1,3% en noviembre y el metro cuadrado pasó el millón de pesos",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "El Objetivo (datos del Gobierno de Córdoba)",
-      "url": "https://elobjetivo.com.ar/contenido/103786/el-costo-de-la-construccion-en-cordoba-aumento-13-en-noviembre"
-    },
-    {
-      "fecha": "2026-12-18",
-      "categoria": "Materiales",
-      "impacto": "medio",
-      "efecto": "negativo",
-      "titulo": "El costo de construir acumula 29,2% en 2026, con la mano de obra en 41% y los materiales en 23,6%",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Urgente24",
-      "url": "https://urgente24.com/dinero/los-costos-la-construccion-acumulan-un-292-alza-2026-n638912"
-    },
-    {
-      "fecha": "2026-12-18",
-      "categoria": "Política",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "Diputados convoca para el 22 a tratar el Presupuesto 2027 y el Súper RIGI",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "Parlamentario",
-      "url": "https://www.parlamentario.com/2026/12/18/con-los-cambios-en-el-presupuesto-y-el-super-rigi-diputados-va-al-recinto-por-ultima-vez-en-el-ano/"
-    },
-    {
-      "fecha": "2026-12-18",
-      "categoria": "Córdoba",
-      "impacto": "alto",
-      "efecto": "negativo",
-      "titulo": "Desocupación del 10,9% en el Gran Córdoba, la segunda más alta del país",
-      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
-      "fuente": "ElDoce",
-      "url": "https://eldoce.tv/politica/2026/12/18/la-desocupacion-subio-al-83-en-argentina-y-en-el-gran-cordoba-escalo-al-109/"
     }
   ]
 }
