@@ -1,4 +1,155 @@
 {
   "actualizado": "2026-12-24",
-  "noticias": []
+  "noticias": [
+    {
+      "fecha": "2026-12-23",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "INDEC fija enero: ISAC el 8, IPC el 14, ICC el 19 y EMAE el 21",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "INDEC",
+      "url": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_1sem2027.pdf"
+    },
+    {
+      "fecha": "2026-12-23",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Industria: la confianza empresarial cerró noviembre en -20,7% y la demanda interna es el principal freno",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/23/pesimismo-industrial-la-falta-de-demanda-local-frena-la-produccion-para-mas-de-la-mitad-de-los-empresarios/"
+    },
+    {
+      "fecha": "2026-12-23",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Dólar estable: oficial en $1.655 y mayorista en $1.628, con el BCRA comprando menos",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Ámbito",
+      "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-miercoles-23-diciembre-n6358916"
+    },
+    {
+      "fecha": "2026-12-23",
+      "categoria": "Normativa",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "El Gobierno postergó hasta febrero el aumento de impuestos a los combustibles",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/23/el-gobierno-postergo-hasta-febrero-la-aplicacion-de-los-aumentos-impositivos-sobre-los-combustibles/"
+    },
+    {
+      "fecha": "2026-12-23",
+      "categoria": "Política",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Córdoba aprobó una reforma electoral que acorta a 60 días el plazo para convocar elecciones",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "El Doce",
+      "url": "https://eldoce.tv/politica/2026/12/23/en-una-sesion-caliente-la-legislatura-aprobo-el-presupuesto-2027-y-avanza-con-la-reforma-electoral/"
+    },
+    {
+      "fecha": "2026-12-23",
+      "categoria": "Córdoba",
+      "impacto": "alto",
+      "efecto": "positivo",
+      "titulo": "Córdoba: la Legislatura aprobó el Presupuesto 2027, la Ley Impositiva y el Código Tributario",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "El Doce / Legislatura de Córdoba",
+      "url": "https://eldoce.tv/politica/2026/12/23/en-una-sesion-caliente-la-legislatura-aprobo-el-presupuesto-2027-y-avanza-con-la-reforma-electoral/"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "YPF y Shell presentaron un RIGI por US$23.068 millones para Vaca Muerta",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/22/vaca-muerta-ypf-y-shell-presentaron-un-rigi-por-usd-23000-millones-para-explotar-petroleo-no-convencional/"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Normativa",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El Súper RIGI es ley: inversiones desde US$1.000 millones con compre argentino de 20%",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Rosario3 / Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/diputados-convirtio-en-ley-el-presupuesto-2027-y-el-super-rigi/"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "El riesgo país abrió el martes en 792 puntos y el dólar oficial sigue en $1.655",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "DolarHoy / Diario Río Negro",
+      "url": "https://dolarhoy.com/dolar/dolar-hoy-el-blue-sigue-en-1-705-y-el-riesgo-pais-quedo-debajo-de-los-800-puntos-20261222102400"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Política",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El Presupuesto 2027 proyecta 4% de crecimiento, 18% de inflación y dólar a $1.847,60",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "DolarHoy",
+      "url": "https://dolarhoy.com/economia/presupuesto-2027-diputados-sesiona-desde-las-14-para-convertirlo-en-ley-con-un-dolar-de-1-847-20261222111800"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Política",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Milei hablará hoy por cadena nacional a las 20:30 y el Gobierno no adelantó el tema",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Noticias NQN",
+      "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/18/365296-milei-hablara-por-cadena-nacional-el-martes-a-las-2030"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Política",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Milei, en cadena nacional: 2027 \"debería ser un año de crecimiento\" y sin anuncios nuevos",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Ámbito",
+      "url": "https://www.ambito.com/politica/javier-milei-grabo-la-cadena-nacional-situacion-economica-y-shock-externo-los-ejes-del-mensaje-n6358854"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Hipotecarios: ANSES adjudicó $850.000 millones en 4 de 10 licitaciones y varios bancos bajaron a 7,5% o menos",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/propiedades/casas-y-departamentos/todos-queremos-que-venga-el-boom-hipotecario-que-falta-para-que-mas-argentinos-compren-su-casa-nid22122026/"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "CABA: las escrituras subieron 22,7% y las hipotecas 49,5% interanual en noviembre",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "iProfesional",
+      "url": "https://www.iprofesional.com/realestate/473053-escrituras-en-caba-subieron-227-y-las-hipotecas-495-en-noviembre"
+    },
+    {
+      "fecha": "2026-12-22",
+      "categoria": "Política",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Diputados sancionó el Presupuesto 2027 con 144 votos a favor",
+      "paraVos": "Puede influir en costos, demanda y decisiones de compra en la construcción en seco.",
+      "fuente": "Rosario3",
+      "url": "https://www.rosario3.com/politica/diputados-sanciono-el-presupuesto-2027-y-el-super-rigi-tras-aceptar-los-cambios-del-senado-20261222-0049.html"
+    }
+  ]
 }
