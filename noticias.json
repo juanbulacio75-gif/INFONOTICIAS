@@ -1,6 +1,26 @@
 {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "noticias": [
+    {
+      "fecha": "2026-12-24",
+      "categoria": "Córdoba",
+      "impacto": "bajo",
+      "efecto": "positivo",
+      "titulo": "Córdoba hará bacheo y mantenimiento en tramos nacionales deteriorados desde enero",
+      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/cordoba/la-provincia-realizara-obras-de-mantenimiento-en-los-tramos-nacionales-deteriorados/"
+    },
+    {
+      "fecha": "2026-12-24",
+      "categoria": "Córdoba",
+      "impacto": "bajo",
+      "efecto": "positivo",
+      "titulo": "Córdoba habilitó otros 7,4 km de la Autopista Ruta 19 y la obra va por el 50%",
+      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
+      "fuente": "Prensa Mercosur",
+      "url": "https://prensamercosur.org/2026/12/24/canada-autopista-ruta-19-llaryora-inauguro-otros-74-kilometros-entre-canada-jeanmaire-y-colonia-marina/"
+    },
     {
       "fecha": "2026-12-24",
       "categoria": "Economía",
@@ -130,26 +150,6 @@
       "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
       "fuente": "Hoy Día Córdoba",
       "url": "https://hoydia.com.ar/turismo/inauguraron-la-renovacion-de-la-peatonal-y-la-manzana-historica-del-centro/"
-    },
-    {
-      "fecha": "2026-12-22",
-      "categoria": "Economía",
-      "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "CABA: las escrituras subieron 22,7% y las hipotecas 49,5% interanual en noviembre",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
-      "fuente": "iProfesional",
-      "url": "https://www.iprofesional.com/realestate/473053-escrituras-en-caba-subieron-227-y-las-hipotecas-495-en-noviembre"
-    },
-    {
-      "fecha": "2026-12-22",
-      "categoria": "Normativa",
-      "impacto": "medio",
-      "efecto": "neutro",
-      "titulo": "Córdoba: sin quórum, la Legislatura postergó al 23/12 la votación final del Presupuesto 2027",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/cordoba/sin-quorum-la-legislatura-postergo-y-desdoblo-la-sesion-entre-manana-y-el-lunes/"
     }
   ]
 }
