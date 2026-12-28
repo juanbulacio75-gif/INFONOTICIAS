@@ -1,13 +1,33 @@
 {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "noticias": [
+    {
+      "fecha": "2026-12-27",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "El peso fue la cuarta moneda emergente con peor desempeño de 2026",
+      "paraVos": "Dato a seguir para dimensionar la demanda y los costos de la construcción en seco.",
+      "fuente": "Noticias de Bariloche (vía Infobae)",
+      "url": "https://www.noticiasdebariloche.com.ar/el-peso-argentino-fue-la-cuarta-moneda-emergente-con-peor-desempeno-en-2026/"
+    },
+    {
+      "fecha": "2026-12-27",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "La economía cierra 2026 con un crecimiento cercano a 0,6% y proyecciones de 2027 entre 2,2% y 3%",
+      "paraVos": "Dato a seguir para dimensionar la demanda y los costos de la construcción en seco.",
+      "fuente": "El Esquiú",
+      "url": "https://www.elesquiu.com/politica/2026/12/27/la-economia-argentina-cerro-2026-con-un-crecimiento-menor-al-esperado-y-nuevos-desafios-para-2027-608747.html"
+    },
     {
       "fecha": "2026-12-26",
       "categoria": "Laboral",
       "impacto": "medio",
       "efecto": "negativo",
       "titulo": "UOCRA: desde enero el oficial cobra $6.954 por hora en la zona A",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
+      "paraVos": "Dato a seguir para dimensionar la demanda y los costos de la construcción en seco.",
       "fuente": "iProfesional",
       "url": "https://www.iprofesional.com/actualidad/473287-aumento-para-albaniles-cuanto-cobraran-por-hora-desde-enero-de-2027"
     },
@@ -17,7 +37,7 @@
       "impacto": "medio",
       "efecto": "negativo",
       "titulo": "El mercado inmobiliario cierra 2026 en una meseta y espera al hipotecario para 2027",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
+      "paraVos": "Dato a seguir para dimensionar la demanda y los costos de la construcción en seco.",
       "fuente": "Perfil",
       "url": "https://www.perfil.com/economia/el-mercado-inmobiliario-cerro-2026-en-una-meseta-y-apuesta-al-credito-hipotecario-para-reactivar-las-ventas-en-2027-ajwGv9K7V74S"
     },
@@ -27,7 +47,7 @@
       "impacto": "medio",
       "efecto": "negativo",
       "titulo": "La economía cierra 2026 estancada y los consultores ven un 2027 de crecimiento acotado",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
+      "paraVos": "Dato a seguir para dimensionar la demanda y los costos de la construcción en seco.",
       "fuente": "Noticias de Bariloche",
       "url": "https://www.noticiasdebariloche.com.ar/la-economia-cerrara-2026-estancada-y-el-2027-sera-de-crecimiento-acotado/"
     },
@@ -37,9 +57,39 @@
       "impacto": "bajo",
       "efecto": "negativo",
       "titulo": "Ventas navideñas: CAME midió una suba de apenas 0,1% interanual",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
+      "paraVos": "Dato a seguir para dimensionar la demanda y los costos de la construcción en seco.",
       "fuente": "Hoy Día Córdoba (datos CAME)",
       "url": "https://hoydia.com.ar/economia/la-navidad-no-reactivo-el-consumo-que-estuvo-prudente-y-apenas-subio-01/"
+    },
+    {
+      "fecha": "2026-12-24",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "positivo",
+      "titulo": "Dólar y riesgo país llegan estables a Navidad: oficial $1.655 y 794 puntos",
+      "paraVos": "Dato a seguir para dimensionar la demanda y los costos de la construcción en seco.",
+      "fuente": "Diario Río Negro",
+      "url": "https://www.rionegro.com.ar/economia/dolar-y-riesgo-pais-hoy-24-de-diciembre-como-llegan-a-navidad-y-cuando-vuelven-a-operar-los-mercados-4847852/"
+    },
+    {
+      "fecha": "2026-12-24",
+      "categoria": "Córdoba",
+      "impacto": "bajo",
+      "efecto": "positivo",
+      "titulo": "Córdoba habilitó otros 7,4 km de la Autopista Ruta 19 y la obra va por el 50%",
+      "paraVos": "Dato a seguir para dimensionar la demanda y los costos de la construcción en seco.",
+      "fuente": "Prensa Mercosur",
+      "url": "https://prensamercosur.org/2026/12/24/canada-autopista-ruta-19-llaryora-inauguro-otros-74-kilometros-entre-canada-jeanmaire-y-colonia-marina/"
+    },
+    {
+      "fecha": "2026-12-24",
+      "categoria": "Córdoba",
+      "impacto": "bajo",
+      "efecto": "positivo",
+      "titulo": "Córdoba hará bacheo y mantenimiento en tramos nacionales deteriorados desde enero",
+      "paraVos": "Dato a seguir para dimensionar la demanda y los costos de la construcción en seco.",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/cordoba/la-provincia-realizara-obras-de-mantenimiento-en-los-tramos-nacionales-deteriorados/"
     },
     {
       "fecha": "2026-12-24",
@@ -47,7 +97,7 @@
       "impacto": "medio",
       "efecto": "negativo",
       "titulo": "Navidad en Córdoba: se vendió algo más en unidades, pero cayó la rentabilidad",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
+      "paraVos": "Dato a seguir para dimensionar la demanda y los costos de la construcción en seco.",
       "fuente": "Perfil Córdoba",
       "url": "https://www.perfil.com/noticias/amp/cordoba/navidad-2026-en-cordoba-se-vendio-mas-cayo-la-rentabilidad-y-las-tarjetas-de-credito-dominaron-las-compras-atulv7l83YFo.phtml"
     },
@@ -57,39 +107,9 @@
       "impacto": "bajo",
       "efecto": "neutro",
       "titulo": "El BCRA no compró dólares en Nochebuena y cortó una racha de siete ruedas",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
+      "paraVos": "Dato a seguir para dimensionar la demanda y los costos de la construcción en seco.",
       "fuente": "Los Andes",
       "url": "https://www.losandes.com.ar/economia/mercados-nochebuena-cuanto-cerro-el-dolar-que-paso-el-riesgo-pais-y-las-acciones-n6019165"
-    },
-    {
-      "fecha": "2026-12-24",
-      "categoria": "Córdoba",
-      "impacto": "bajo",
-      "efecto": "positivo",
-      "titulo": "Córdoba hará bacheo y mantenimiento en tramos nacionales deteriorados desde enero",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/cordoba/la-provincia-realizara-obras-de-mantenimiento-en-los-tramos-nacionales-deteriorados/"
-    },
-    {
-      "fecha": "2026-12-24",
-      "categoria": "Córdoba",
-      "impacto": "bajo",
-      "efecto": "positivo",
-      "titulo": "Córdoba habilitó otros 7,4 km de la Autopista Ruta 19 y la obra va por el 50%",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
-      "fuente": "Prensa Mercosur",
-      "url": "https://prensamercosur.org/2026/12/24/canada-autopista-ruta-19-llaryora-inauguro-otros-74-kilometros-entre-canada-jeanmaire-y-colonia-marina/"
-    },
-    {
-      "fecha": "2026-12-24",
-      "categoria": "Economía",
-      "impacto": "bajo",
-      "efecto": "positivo",
-      "titulo": "Dólar y riesgo país llegan estables a Navidad: oficial $1.655 y 794 puntos",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
-      "fuente": "Diario Río Negro",
-      "url": "https://www.rionegro.com.ar/economia/dolar-y-riesgo-pais-hoy-24-de-diciembre-como-llegan-a-navidad-y-cuando-vuelven-a-operar-los-mercados-4847852/"
     },
     {
       "fecha": "2026-12-24",
@@ -97,7 +117,7 @@
       "impacto": "bajo",
       "efecto": "neutro",
       "titulo": "Bancos abren el 24 de diciembre pese al asueto estatal y cierran el 25 y el 1 de enero",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
+      "paraVos": "Dato a seguir para dimensionar la demanda y los costos de la construcción en seco.",
       "fuente": "MDZ Online",
       "url": "https://www.mdzol.com/economia/2026/12/24/tras-la-polemica-habra-bancos-este-24-de-diciembre-como-funcionaran-2004373.html"
     },
@@ -107,19 +127,9 @@
       "impacto": "medio",
       "efecto": "positivo",
       "titulo": "Las reservas del BCRA subieron US$567 millones y tocaron su nivel más alto desde 2019",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
+      "paraVos": "Dato a seguir para dimensionar la demanda y los costos de la construcción en seco.",
       "fuente": "Ámbito",
       "url": "https://www.ambito.com/finanzas/las-reservas-del-bcra-treparon-casi-us570-millones-y-tocaron-otro-maximo-2019-desembolso-del-bid-n6359296/amp"
-    },
-    {
-      "fecha": "2026-12-23",
-      "categoria": "Política",
-      "impacto": "bajo",
-      "efecto": "neutro",
-      "titulo": "Córdoba aprobó una reforma electoral que acorta a 60 días el plazo para convocar elecciones",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
-      "fuente": "El Doce",
-      "url": "https://eldoce.tv/politica/2026/12/23/en-una-sesion-caliente-la-legislatura-aprobo-el-presupuesto-2027-y-avanza-con-la-reforma-electoral/"
     },
     {
       "fecha": "2026-12-23",
@@ -127,29 +137,19 @@
       "impacto": "bajo",
       "efecto": "neutro",
       "titulo": "INDEC fija enero: ISAC el 8, IPC el 14, ICC el 19 y EMAE el 21",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
+      "paraVos": "Dato a seguir para dimensionar la demanda y los costos de la construcción en seco.",
       "fuente": "INDEC",
       "url": "https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_1sem2027.pdf"
     },
     {
       "fecha": "2026-12-23",
-      "categoria": "Córdoba",
-      "impacto": "alto",
-      "efecto": "positivo",
-      "titulo": "Córdoba: la Legislatura aprobó el Presupuesto 2027, la Ley Impositiva y el Código Tributario",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
-      "fuente": "El Doce / Legislatura de Córdoba",
-      "url": "https://eldoce.tv/politica/2026/12/23/en-una-sesion-caliente-la-legislatura-aprobo-el-presupuesto-2027-y-avanza-con-la-reforma-electoral/"
-    },
-    {
-      "fecha": "2026-12-23",
-      "categoria": "Normativa",
+      "categoria": "Economía",
       "impacto": "medio",
-      "efecto": "positivo",
-      "titulo": "El Gobierno postergó hasta febrero el aumento de impuestos a los combustibles",
-      "paraVos": "Puede influir en costos, demanda y financiación de la construcción en seco.",
+      "efecto": "negativo",
+      "titulo": "Industria: la confianza empresarial cerró noviembre en -20,7% y la demanda interna es el principal freno",
+      "paraVos": "Dato a seguir para dimensionar la demanda y los costos de la construcción en seco.",
       "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/23/el-gobierno-postergo-hasta-febrero-la-aplicacion-de-los-aumentos-impositivos-sobre-los-combustibles/"
+      "url": "https://www.infobae.com/economia/2026/12/23/pesimismo-industrial-la-falta-de-demanda-local-frena-la-produccion-para-mas-de-la-mitad-de-los-empresarios/"
     }
   ]
 }
