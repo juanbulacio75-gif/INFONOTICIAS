@@ -1,155 +1,155 @@
 {
- "actualizado": "2026-12-30",
- "noticias": [
-  {
-   "fecha": "2026-12-29",
-   "categoria": "Economía",
-   "impacto": "bajo",
-   "efecto": "neutro",
-   "titulo": "El riesgo país volvió a superar los 800 puntos y el BCRA no compró dólares por tercera rueda",
-   "paraVos": "Impacto indirecto en la demanda y los costos de la construcción en seco.",
-   "fuente": "Noticias de Bariloche / Ámbito",
-   "url": "https://www.noticiasdebariloche.com.ar/el-riesgo-pais-volvio-a-superar-los-800-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/"
-  },
-  {
-   "fecha": "2026-12-29",
-   "categoria": "Política",
-   "impacto": "medio",
-   "efecto": "neutro",
-   "titulo": "El mercado despide 2026 con estabilidad cambiaria, pero sin despejar el riesgo político",
-   "paraVos": "Impacto indirecto en la demanda y los costos de la construcción en seco.",
-   "fuente": "Perfil",
-   "url": "https://www.perfil.com/economia/el-mercado-argentino-despide-2026-con-estabilidad-cambiaria-pero-sin-despejar-el-riesgo-politico-ah3NK8N9qafu"
-  },
-  {
-   "fecha": "2026-12-28",
-   "categoria": "Materiales",
-   "impacto": "medio",
-   "efecto": "neutro",
-   "titulo": "Allaria rebaja a Loma Negra y espera que el cemento se recupere gradualmente desde el segundo trimestre de 2027",
-   "paraVos": "Impacto indirecto en la demanda y los costos de la construcción en seco.",
-   "fuente": "iProfesional",
-   "url": "https://www.iprofesional.com/finanzas/473145-por-que-allaria-ya-no-recomienda-comprar-la-accion-de-loma-negra"
-  },
-  {
-   "fecha": "2026-12-28",
-   "categoria": "Córdoba",
-   "impacto": "bajo",
-   "efecto": "neutro",
-   "titulo": "Córdoba: las ventas navideñas de comercios de cercanía cayeron 4,5%, menos que el 8,3% del resto del año",
-   "paraVos": "Impacto indirecto en la demanda y los costos de la construcción en seco.",
-   "fuente": "Hoy Día Córdoba",
-   "url": "https://hoydia.com.ar/economia/las-ventas-navidenas-en-cordoba-cayeron-45-pero-moderaron-la-baja-respecto-del-resto-del-ano/"
-  },
-  {
-   "fecha": "2026-12-28",
-   "categoria": "Economía",
-   "impacto": "bajo",
-   "efecto": "neutro",
-   "titulo": "El dólar cierra diciembre estable en máximos nominales y sube menos que la inflación",
-   "paraVos": "Impacto indirecto en la demanda y los costos de la construcción en seco.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/28/el-dolar-se-mantuvo-estable-en-un-maximo-nominal-y-crece-por-debajo-de-la-inflacion-en-diciembre/"
-  },
-  {
-   "fecha": "2026-12-28",
-   "categoria": "Laboral",
-   "impacto": "medio",
-   "efecto": "negativo",
-   "titulo": "Idesa: el empleo asalariado formal cayó 300 mil puestos y la construcción está 14% abajo de 2023",
-   "paraVos": "Impacto indirecto en la demanda y los costos de la construcción en seco.",
-   "fuente": "Hoy Día Córdoba (informe Idesa)",
-   "url": "https://hoydia.com.ar/economia/empleo-formal-cayo-milei/"
-  },
-  {
-   "fecha": "2026-12-28",
-   "categoria": "Economía",
-   "impacto": "medio",
-   "efecto": "positivo",
-   "titulo": "Consultoras estiman una inflación de diciembre de entre 1,5% y 1,8%, la más baja para ese mes desde 2016",
-   "paraVos": "Impacto indirecto en la demanda y los costos de la construcción en seco.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/la-inflacion-de-diciembre-podria-ser-la-mas-baja-para-ese-mes-en-diez-anos-nid28122026/"
-  },
-  {
-   "fecha": "2026-12-28",
-   "categoria": "Economía",
-   "impacto": "bajo",
-   "efecto": "neutro",
-   "titulo": "Para el vencimiento del 9 de enero, el Gobierno descarta usar el swap con China",
-   "paraVos": "Impacto indirecto en la demanda y los costos de la construcción en seco.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/28/para-el-pago-de-enero-el-gobierno-descarta-utilizar-el-swap-con-china-y-tambien-otros-usd-300-millones-que-llegan-este-lunes/"
-  },
-  {
-   "fecha": "2026-12-27",
-   "categoria": "Córdoba",
-   "impacto": "bajo",
-   "efecto": "neutro",
-   "titulo": "Córdoba en enero: sin suba de boleto, gas sin contribución municipal y agua con nuevos tramos",
-   "paraVos": "Impacto indirecto en la demanda y los costos de la construcción en seco.",
-   "fuente": "Hoy Día Córdoba",
-   "url": "https://hoydia.com.ar/economia/aumentos-enero-pais-cordoba/"
-  },
-  {
-   "fecha": "2026-12-27",
-   "categoria": "Economía",
-   "impacto": "bajo",
-   "efecto": "neutro",
-   "titulo": "La economía cierra 2026 con un crecimiento cercano a 0,6% y proyecciones de 2027 entre 2,2% y 3%",
-   "paraVos": "Impacto indirecto en la demanda y los costos de la construcción en seco.",
-   "fuente": "El Esquiú",
-   "url": "https://www.elesquiu.com/politica/2026/12/27/la-economia-argentina-cerro-2026-con-un-crecimiento-menor-al-esperado-y-nuevos-desafios-para-2027-608747.html"
-  },
-  {
-   "fecha": "2026-12-27",
-   "categoria": "Economía",
-   "impacto": "bajo",
-   "efecto": "neutro",
-   "titulo": "El peso fue la cuarta moneda emergente con peor desempeño de 2026",
-   "paraVos": "Impacto indirecto en la demanda y los costos de la construcción en seco.",
-   "fuente": "Noticias de Bariloche (vía Infobae)",
-   "url": "https://www.noticiasdebariloche.com.ar/el-peso-argentino-fue-la-cuarta-moneda-emergente-con-peor-desempeno-en-2026/"
-  },
-  {
-   "fecha": "2026-12-26",
-   "categoria": "Economía",
-   "impacto": "medio",
-   "efecto": "negativo",
-   "titulo": "El mercado inmobiliario cierra 2026 en una meseta y espera al hipotecario para 2027",
-   "paraVos": "Impacto indirecto en la demanda y los costos de la construcción en seco.",
-   "fuente": "Perfil",
-   "url": "https://www.perfil.com/economia/el-mercado-inmobiliario-cerro-2026-en-una-meseta-y-apuesta-al-credito-hipotecario-para-reactivar-las-ventas-en-2027-ajwGv9K7V74S"
-  },
-  {
-   "fecha": "2026-12-26",
-   "categoria": "Laboral",
-   "impacto": "medio",
-   "efecto": "negativo",
-   "titulo": "UOCRA: desde enero el oficial cobra $6.954 por hora en la zona A",
-   "paraVos": "Impacto indirecto en la demanda y los costos de la construcción en seco.",
-   "fuente": "iProfesional",
-   "url": "https://www.iprofesional.com/actualidad/473287-aumento-para-albaniles-cuanto-cobraran-por-hora-desde-enero-de-2027"
-  },
-  {
-   "fecha": "2026-12-26",
-   "categoria": "Economía",
-   "impacto": "bajo",
-   "efecto": "negativo",
-   "titulo": "Enero 2027: alquileres por ICL suben 31,81% anual y las expensas podrían subir hasta 30% en el año",
-   "paraVos": "Impacto indirecto en la demanda y los costos de la construcción en seco.",
-   "fuente": "Perfil",
-   "url": "https://www.perfil.com/noticias/amp/economia/aumentos-de-enero-2027-suben-las-prepagas-la-luz-el-gas-los-impuestos-y-las-expensas-ampDe1c1idHz.phtml"
-  },
-  {
-   "fecha": "2026-12-26",
-   "categoria": "Economía",
-   "impacto": "bajo",
-   "efecto": "neutro",
-   "titulo": "Camarco Corrientes: la construcción cerró un año difícil y espera que la obra privada impulse 2027",
-   "paraVos": "Impacto indirecto en la demanda y los costos de la construcción en seco.",
-   "fuente": "Diario Época (Corrientes)",
-   "url": "https://www.diarioepoca.com/1398427-la-construccion-cerro-un-ano-dificil-y-apuesta-a-la-obra-privada-para-salir"
-  }
- ]
+  "actualizado": "2026-12-31",
+  "noticias": [
+    {
+      "fecha": "2026-12-30",
+      "categoria": "Materiales",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Acero: la producción de noviembre cayó 2,6% interanual y la Cámara dice que la obra privada consume poco",
+      "paraVos": "La demanda y los precios de materiales condicionan los costos de la construcción en seco.",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/economia/la-produccion-de-acero-cayo-en-noviembre-y-la-industria-advierte-por-una-economia-a-dos-velocidades-ar5yL3I74kpL"
+    },
+    {
+      "fecha": "2026-12-30",
+      "categoria": "Laboral",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "IERIC: el empleo registrado en construcción llegó a 368.786 puestos en octubre, el nivel más alto desde enero de 2024",
+      "paraVos": "Los costos laborales y el empleo del sector influyen en los presupuestos de obra en seco.",
+      "fuente": "Construar (IERIC)",
+      "url": "https://www.construar.com.ar/2026/12/ieric-informe-de-coyuntura-diciembre-2026/"
+    },
+    {
+      "fecha": "2026-12-30",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "La industria cayó 0,6% mensual en noviembre y acumula -2% en 2026; el Construya subió 13% pero sigue 20% abajo de 2022",
+      "paraVos": "Cambios en costos y precios de insumos pueden afectar presupuestos de construcción en seco.",
+      "fuente": "Noticias Argentinas (CEU-UIA)",
+      "url": "https://noticiasargentinas.com/economia/la-industria-volvio-a-retroceder-en-noviembre-y-acumula-una-contraccion-del-2--en-2026_a6b351be5cef1413a96ef6616"
+    },
+    {
+      "fecha": "2026-12-30",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "BCRA mantiene las bandas cambiarias en 2027, sin monto fijo de compra de dólares",
+      "paraVos": "Cambios en costos y precios de insumos pueden afectar presupuestos de construcción en seco.",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/economia/bcra-bandas-meta-reservas/"
+    },
+    {
+      "fecha": "2026-12-30",
+      "categoria": "Córdoba",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Córdoba: anticipos por $3.210 millones a 31 municipios y comunas para viviendas y obras",
+      "paraVos": "La obra y el consumo locales pueden mover la demanda de construcción en seco en la región.",
+      "fuente": "La Jornada Web",
+      "url": "https://lajornadaweb.com.ar/la-provincia-impulsa-la-construccion-de-viviendas-e-infraestructura-en-municipios-y-comunas/"
+    },
+    {
+      "fecha": "2026-12-29",
+      "categoria": "Política",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "El mercado despide 2026 con estabilidad cambiaria, pero sin despejar el riesgo político",
+      "paraVos": "El contexto político y económico define el clima de inversión para la construcción en seco.",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/economia/el-mercado-argentino-despide-2026-con-estabilidad-cambiaria-pero-sin-despejar-el-riesgo-politico-ah3NK8N9qafu"
+    },
+    {
+      "fecha": "2026-12-29",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "El riesgo país volvió a superar los 800 puntos y el BCRA no compró dólares por tercera rueda",
+      "paraVos": "Cambios en costos y precios de insumos pueden afectar presupuestos de construcción en seco.",
+      "fuente": "Noticias de Bariloche / Ámbito",
+      "url": "https://www.noticiasdebariloche.com.ar/el-riesgo-pais-volvio-a-superar-los-800-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/"
+    },
+    {
+      "fecha": "2026-12-29",
+      "categoria": "Laboral",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "UOCRA: Capital Humano homologó la paritaria de diciembre a febrero",
+      "paraVos": "Los costos laborales y el empleo del sector influyen en los presupuestos de obra en seco.",
+      "fuente": "Calcular Sueldo",
+      "url": "https://calcularsueldo.com.ar/paritarias/17117/sueldos-uocra-enero-2027.html"
+    },
+    {
+      "fecha": "2026-12-28",
+      "categoria": "Materiales",
+      "impacto": "medio",
+      "efecto": "neutro",
+      "titulo": "Allaria rebaja a Loma Negra y espera que el cemento se recupere gradualmente desde el segundo trimestre de 2027",
+      "paraVos": "La demanda y los precios de materiales condicionan los costos de la construcción en seco.",
+      "fuente": "iProfesional",
+      "url": "https://www.iprofesional.com/finanzas/473145-por-que-allaria-ya-no-recomienda-comprar-la-accion-de-loma-negra"
+    },
+    {
+      "fecha": "2026-12-28",
+      "categoria": "Córdoba",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Fedecom: la Navidad cordobesa cortó 30 meses de caídas con +1,2%, pero no ve un 2027 muy por encima de 2026",
+      "paraVos": "La obra y el consumo locales pueden mover la demanda de construcción en seco en la región.",
+      "fuente": "Perfil Córdoba",
+      "url": "https://www.perfil.com/cordoba/no-vemos-que-2027-este-muy-por-encima-de-2026-la-advertencia-de-fedecom-tras-el-crecimiento-del-12-azltK3W2o7tw"
+    },
+    {
+      "fecha": "2026-12-28",
+      "categoria": "Córdoba",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Córdoba: las ventas navideñas de comercios de cercanía cayeron 4,5%, menos que el 8,3% del resto del año",
+      "paraVos": "La obra y el consumo locales pueden mover la demanda de construcción en seco en la región.",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/economia/las-ventas-navidenas-en-cordoba-cayeron-45-pero-moderaron-la-baja-respecto-del-resto-del-ano/"
+    },
+    {
+      "fecha": "2026-12-28",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "El dólar cierra diciembre estable en máximos nominales y sube menos que la inflación",
+      "paraVos": "Cambios en costos y precios de insumos pueden afectar presupuestos de construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/28/el-dolar-se-mantuvo-estable-en-un-maximo-nominal-y-crece-por-debajo-de-la-inflacion-en-diciembre/"
+    },
+    {
+      "fecha": "2026-12-28",
+      "categoria": "Laboral",
+      "impacto": "medio",
+      "efecto": "negativo",
+      "titulo": "Idesa: el empleo asalariado formal cayó 300 mil puestos y la construcción está 14% abajo de 2023",
+      "paraVos": "Los costos laborales y el empleo del sector influyen en los presupuestos de obra en seco.",
+      "fuente": "Hoy Día Córdoba (informe Idesa)",
+      "url": "https://hoydia.com.ar/economia/empleo-formal-cayo-milei/"
+    },
+    {
+      "fecha": "2026-12-28",
+      "categoria": "Economía",
+      "impacto": "medio",
+      "efecto": "positivo",
+      "titulo": "Consultoras estiman una inflación de diciembre de entre 1,5% y 1,8%, la más baja para ese mes desde 2016",
+      "paraVos": "Cambios en costos y precios de insumos pueden afectar presupuestos de construcción en seco.",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/la-inflacion-de-diciembre-podria-ser-la-mas-baja-para-ese-mes-en-diez-anos-nid28122026/"
+    },
+    {
+      "fecha": "2026-12-28",
+      "categoria": "Economía",
+      "impacto": "bajo",
+      "efecto": "neutro",
+      "titulo": "Para el vencimiento del 9 de enero, el Gobierno descarta usar el swap con China",
+      "paraVos": "Cambios en costos y precios de insumos pueden afectar presupuestos de construcción en seco.",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/28/para-el-pago-de-enero-el-gobierno-descarta-utilizar-el-swap-con-china-y-tambien-otros-usd-300-millones-que-llegan-este-lunes/"
+    }
+  ]
 }
